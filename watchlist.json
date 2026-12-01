@@ -214,7 +214,9 @@
     "T": {
         "group": "Small/Mid Growth",
         "sector_etf": "XLC",
-        "gics_sector": "Communication Services"
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
     },
     "TSM": {
         "group": "Small/Mid Growth",
@@ -1001,5 +1003,40 @@
         "gics_sector": "Real Estate",
         "source": "sector_scan",
         "selection_reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY"
+    },
+    "CHTR": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+    },
+    "DIS": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+    },
+    "TMUS": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+    },
+    "CMCSA": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+    },
+    "NEM": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLB",
+        "gics_sector": "Materials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #5 XLB; ranked by 21-session RS vs SPY"
     }
 }
