@@ -48,9 +48,9 @@
     "U": {
         "status": "provider_reported",
         "date": "2027-02-10",
-        "checked_at": "2026-12-03T13:03:35.833859+00:00",
+        "checked_at": "2026-12-04T21:37:17.205205+00:00",
         "source": "Yahoo Finance",
-        "days_until": 69,
+        "days_until": 68,
         "within_7_days": false
     },
     "TEAM": {
@@ -192,9 +192,9 @@
     "NCLH": {
         "status": "provider_reported",
         "date": "2027-03-01",
-        "checked_at": "2026-12-03T13:03:36.155093+00:00",
+        "checked_at": "2026-12-04T21:37:17.604058+00:00",
         "source": "Yahoo Finance",
-        "days_until": 88,
+        "days_until": 87,
         "within_7_days": false
     },
     "APP": {
@@ -215,11 +215,11 @@
     },
     "AI": {
         "status": "provider_reported",
-        "date": "2026-12-02",
-        "checked_at": "2026-11-28T19:00:11.363728+00:00",
+        "date": "2027-03-03",
+        "checked_at": "2026-12-04T21:37:19.778597+00:00",
         "source": "Yahoo Finance",
-        "days_until": 4,
-        "within_7_days": true
+        "days_until": 89,
+        "within_7_days": false
     },
     "OSCR": {
         "status": "provider_reported",
@@ -430,10 +430,10 @@
     },
     "PATH": {
         "status": "provider_reported",
-        "date": "2026-12-03",
-        "checked_at": "2026-11-13T18:34:38.952680+00:00",
+        "date": "2027-03-10",
+        "checked_at": "2026-12-04T21:37:16.802127+00:00",
         "source": "Yahoo Finance",
-        "days_until": 20,
+        "days_until": 96,
         "within_7_days": false
     },
     "TER": {
@@ -868,9 +868,9 @@
     "RBLX": {
         "status": "provider_reported",
         "date": "2027-02-04",
-        "checked_at": "2026-11-28T19:00:26.099040+00:00",
+        "checked_at": "2026-12-04T21:37:17.985103+00:00",
         "source": "Yahoo Finance",
-        "days_until": 68,
+        "days_until": 62,
         "within_7_days": false
     },
     "RCL": {
@@ -996,9 +996,9 @@
     "NUE": {
         "status": "provider_reported",
         "date": "2027-01-25",
-        "checked_at": "2026-12-01T03:56:19.313579+00:00",
+        "checked_at": "2026-12-04T21:37:18.360744+00:00",
         "source": "Yahoo Finance",
-        "days_until": 56,
+        "days_until": 52,
         "within_7_days": false
     },
     "HAL": {
@@ -1084,9 +1084,9 @@
     "V": {
         "status": "provider_reported",
         "date": "2027-01-26",
-        "checked_at": "2026-12-01T03:56:19.930766+00:00",
+        "checked_at": "2026-12-04T21:37:18.735796+00:00",
         "source": "Yahoo Finance",
-        "days_until": 57,
+        "days_until": 53,
         "within_7_days": false
     },
     "BRK-B": {
@@ -1196,9 +1196,9 @@
     "BLK": {
         "status": "provider_reported",
         "date": "2027-01-14",
-        "checked_at": "2026-12-01T03:56:20.374070+00:00",
+        "checked_at": "2026-12-04T21:37:19.077506+00:00",
         "source": "Yahoo Finance",
-        "days_until": 45,
+        "days_until": 41,
         "within_7_days": false
     },
     "TTD": {
@@ -1239,6 +1239,14 @@
         "checked_at": "2026-12-04T13:08:48.906186+00:00",
         "source": "Yahoo Finance",
         "days_until": 55,
+        "within_7_days": false
+    },
+    "NEM": {
+        "status": "provider_reported",
+        "date": "2027-02-18",
+        "checked_at": "2026-12-04T21:37:19.414473+00:00",
+        "source": "Yahoo Finance",
+        "days_until": 76,
         "within_7_days": false
     }
 }
