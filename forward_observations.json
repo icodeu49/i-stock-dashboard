@@ -4154,7 +4154,12 @@
             "signal_date": "2026-11-04",
             "recorded_at": "2026-11-05T20:46:29.559906+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-06",
+            "end_date": "2026-12-04",
+            "return_20_sessions_pct": 2.797644128793486,
+            "spy_return_20_sessions_pct": -1.214033049587382,
+            "adverse_excursion_pct": -5.363788508208356
         },
         "daily-risk-v2:Daily:signal:MSFT:Daily:2026-11-04:buy": {
             "strategy": "Daily",
@@ -4266,7 +4271,12 @@
             "signal_date": "2026-11-04",
             "recorded_at": "2026-11-05T20:46:29.559906+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-06",
+            "end_date": "2026-12-04",
+            "return_20_sessions_pct": 12.082995525669226,
+            "spy_return_20_sessions_pct": -1.214033049587382,
+            "adverse_excursion_pct": -0.442765012949875
         },
         "daily-risk-v2:Aligned daily:signal:UNFI:Daily:2026-11-04:buy": {
             "strategy": "Aligned daily",
@@ -4274,7 +4284,12 @@
             "signal_date": "2026-11-04",
             "recorded_at": "2026-11-05T20:46:29.559906+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-06",
+            "end_date": "2026-12-04",
+            "return_20_sessions_pct": 12.082995525669226,
+            "spy_return_20_sessions_pct": -1.214033049587382,
+            "adverse_excursion_pct": -0.442765012949875
         },
         "daily-risk-v2:Daily:signal:OSCR:Daily:2026-11-04:buy": {
             "strategy": "Daily",
@@ -7638,6 +7653,6 @@
             "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-04T21:37:20.211889+00:00",
+    "updated_at": "2026-12-05T13:02:14.056037+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }
