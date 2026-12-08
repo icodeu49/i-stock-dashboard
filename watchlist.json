@@ -270,7 +270,9 @@
     "IRM": {
         "group": "Small/Mid Growth",
         "sector_etf": "XLRE",
-        "gics_sector": "Real Estate"
+        "gics_sector": "Real Estate",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY"
     },
     "PATH": {
         "group": "Small/Mid Growth",
@@ -1038,5 +1040,19 @@
         "gics_sector": "Materials",
         "source": "sector_scan",
         "selection_reason": "Top-five stock in sector #5 XLB; ranked by 21-session RS vs SPY"
+    },
+    "KO": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLP",
+        "gics_sector": "Consumer Staples",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY"
+    },
+    "VZ": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY"
     }
 }
