@@ -5636,7 +5636,12 @@
             "signal_date": "2026-11-10",
             "recorded_at": "2026-11-11T13:03:01.672962+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-11",
+            "end_date": "2026-12-09",
+            "return_20_sessions_pct": -5.455638013727471,
+            "spy_return_20_sessions_pct": -4.521799784726632,
+            "adverse_excursion_pct": -23.112637366445178
         },
         "daily-risk-v2:Daily:signal:FLYW:Daily:2026-11-10:buy": {
             "strategy": "Daily",
@@ -8257,6 +8262,6 @@
             "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-10T02:04:27.367339+00:00",
+    "updated_at": "2026-12-10T04:10:36.310595+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }
