@@ -249,9 +249,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #1 XLV; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #5 XLV; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLV"
                 }
             },
@@ -268,9 +268,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #1 XLV; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #5 XLV; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLV"
                 }
             },
@@ -287,9 +287,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #1 XLV; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #5 XLV; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLV"
                 }
             },
@@ -307,9 +307,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #1 XLV; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLV"
+                    "sector_etf": "XLV",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "trends": {
@@ -346,9 +347,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLP"
+                    "sector_etf": "XLP",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "trends": {
@@ -364,7 +366,7 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
                     "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLP"
@@ -403,7 +405,7 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
                     "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLP"
@@ -422,11 +424,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-10-23",
-                    "active": false,
-                    "reason": "Top-five stock in sector #5 XLY; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLY",
-                    "inactive_asof": "2026-11-05"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLY"
                 }
             },
             "trends": {
@@ -496,11 +497,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
-                    "reason": "Top-five stock in sector #2 XLY; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLY",
-                    "inactive_asof": "2026-12-07"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLY"
                 }
             },
             "trends": {
@@ -1181,9 +1181,9 @@
                 },
                 "sector_scan": {
                     "first_selected_asof": "2026-12-07",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLC"
                 }
             },
@@ -1483,9 +1483,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-12-07",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE"
+                    "sector_etf": "XLRE",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "trends": {
@@ -1943,11 +1944,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-12",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
-                    "reason": "Top-five stock in sector #2 XLY; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLY",
-                    "inactive_asof": "2026-12-07"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLY"
                 }
             },
             "added_at": "2026-10-12T21:53:28.789201+00:00",
@@ -1987,7 +1987,7 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
                     "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLP"
@@ -2008,11 +2008,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
-                    "last_selected_asof": "2026-10-16",
-                    "active": false,
-                    "reason": "Top-five stock in sector #3 XLV; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLV",
-                    "inactive_asof": "2026-10-23"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #5 XLV; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLV"
                 }
             },
             "added_at": "2026-10-19T19:30:33.247033+00:00",
@@ -2141,9 +2140,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #4 XLU; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLU"
+                    "sector_etf": "XLU",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-10-19T19:30:33.247033+00:00",
@@ -2162,9 +2162,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #4 XLU; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLU"
+                    "sector_etf": "XLU",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-10-19T19:30:33.247033+00:00",
@@ -2205,9 +2206,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #4 XLU; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLU"
+                    "sector_etf": "XLU",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-10-19T19:30:33.247033+00:00",
@@ -2226,9 +2228,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-10-16",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #4 XLU; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLU"
+                    "sector_etf": "XLU",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-10-19T19:30:33.247033+00:00",
@@ -2268,11 +2271,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-23",
-                    "last_selected_asof": "2026-11-23",
-                    "active": false,
-                    "reason": "Top-five stock in sector #1 XLP; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLP",
-                    "inactive_asof": "2026-11-30"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLP"
                 }
             },
             "added_at": "2026-10-26T19:35:38.727780+00:00",
@@ -2378,11 +2380,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-10-23",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
-                    "reason": "Top-five stock in sector #2 XLY; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLY",
-                    "inactive_asof": "2026-12-07"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLY"
                 }
             },
             "added_at": "2026-10-26T19:35:38.727780+00:00",
@@ -2400,9 +2401,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-02",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #1 XLV; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #5 XLV; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLV"
                 }
             },
@@ -2509,11 +2510,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
-                    "reason": "Top-five stock in sector #3 XLP; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLP",
-                    "inactive_asof": "2026-12-07"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLP"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2532,9 +2532,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE"
+                    "sector_etf": "XLRE",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2552,11 +2553,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-11-09",
-                    "active": false,
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
                     "reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE",
-                    "inactive_asof": "2026-11-16"
+                    "sector_etf": "XLRE"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2574,11 +2574,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-11-23",
-                    "active": false,
-                    "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE",
-                    "inactive_asof": "2026-11-30"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLRE"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2596,9 +2595,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLRE"
                 }
             },
@@ -2617,11 +2616,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-11-05",
-                    "active": false,
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
                     "reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE",
-                    "inactive_asof": "2026-11-05"
+                    "sector_etf": "XLRE"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2639,11 +2637,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-05",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
-                    "reason": "Top-five stock in sector #2 XLY; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLY",
-                    "inactive_asof": "2026-12-07"
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
+                    "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+                    "sector_etf": "XLY"
                 }
             },
             "added_at": "2026-11-06T00:20:22.649475+00:00",
@@ -2793,9 +2790,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-09",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLRE"
                 }
             },
@@ -2881,9 +2878,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-11-16",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #4 XLU; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLU"
+                    "sector_etf": "XLU",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-11-16T23:02:27.938616+00:00",
@@ -2924,9 +2922,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-11-23",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #5 XLRE; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLRE"
+                    "sector_etf": "XLRE",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-11-24T01:16:32.627522+00:00",
@@ -2944,9 +2943,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-30",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLC"
                 }
             },
@@ -2965,9 +2964,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-30",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLC"
                 }
             },
@@ -2987,9 +2986,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-11-30",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLC"
+                    "sector_etf": "XLC",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-12-01T04:16:21.840134+00:00",
@@ -3007,11 +3007,10 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-11-30",
-                    "last_selected_asof": "2026-11-30",
-                    "active": false,
+                    "last_selected_asof": "2026-12-14",
+                    "active": true,
                     "reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLC",
-                    "inactive_asof": "2026-12-07"
+                    "sector_etf": "XLC"
                 }
             },
             "added_at": "2026-12-01T04:16:21.840134+00:00",
@@ -3052,9 +3051,10 @@
                 "sector_scan": {
                     "first_selected_asof": "2026-12-07",
                     "last_selected_asof": "2026-12-07",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-five stock in sector #2 XLP; ranked by 21-session RS vs SPY",
-                    "sector_etf": "XLP"
+                    "sector_etf": "XLP",
+                    "inactive_asof": "2026-12-14"
                 }
             },
             "added_at": "2026-12-08T03:13:11.842670+00:00",
@@ -3072,9 +3072,9 @@
             "sources": {
                 "sector_scan": {
                     "first_selected_asof": "2026-12-07",
-                    "last_selected_asof": "2026-12-07",
+                    "last_selected_asof": "2026-12-14",
                     "active": true,
-                    "reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY",
+                    "reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
                     "sector_etf": "XLC"
                 }
             },
@@ -9976,7 +9976,91 @@
             "source": "momentum_scan",
             "asof": "2026-12-14",
             "observed_at": "2026-12-15T10:48:19.826583+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "LLY",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "MO",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "IRM",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "SO",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "AEP",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "DUK",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "SRE",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "PSA",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "PCG",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "EQIX",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "TMUS",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "KO",
+            "source": "sector_scan",
+            "asof": "2026-12-14",
+            "observed_at": "2026-12-15T11:00:06.555010+00:00"
         }
     ],
-    "updated_at": "2026-12-15T10:53:26.189108+00:00"
+    "updated_at": "2026-12-15T11:00:06.555010+00:00"
 }
