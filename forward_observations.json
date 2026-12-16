@@ -6377,7 +6377,12 @@
             "signal_date": "2026-11-17",
             "recorded_at": "2026-11-17T21:54:28.530672+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-18",
+            "end_date": "2026-12-16",
+            "return_20_sessions_pct": -4.398155577444973,
+            "spy_return_20_sessions_pct": -5.3595445701119075,
+            "adverse_excursion_pct": -6.689575801102842
         },
         "daily-risk-v2:Aligned daily:signal:ENR:Daily:2026-11-17:buy": {
             "strategy": "Aligned daily",
@@ -6385,7 +6390,12 @@
             "signal_date": "2026-11-17",
             "recorded_at": "2026-11-17T21:54:28.530672+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-18",
+            "end_date": "2026-12-16",
+            "return_20_sessions_pct": -4.398155577444973,
+            "spy_return_20_sessions_pct": -5.3595445701119075,
+            "adverse_excursion_pct": -6.689575801102842
         },
         "daily-risk-v2:Daily:signal:UNFI:Daily:2026-11-17:buy": {
             "strategy": "Daily",
@@ -8874,8 +8884,120 @@
             "recorded_at": "2026-12-16T05:10:33.624068+00:00",
             "policy": "daily-risk-v2",
             "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:CARD:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "CARD",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:CCL:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "CCL",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:APP:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "APP",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:APP:Daily:2026-12-16:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "APP",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:TMO:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "TMO",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:AMGN:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "AMGN",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:PG:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "PG",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:PG:Daily:2026-12-16:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "PG",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:PSA:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "PSA",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:PSA:Daily:2026-12-16:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "PSA",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:AMT:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "AMT",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:AMT:Daily:2026-12-16:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "AMT",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:MA:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "MA",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:CCI:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "CCI",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-16T21:50:00.515558+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-16T20:20:34.014798+00:00",
+    "updated_at": "2026-12-16T21:50:00.515558+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }
