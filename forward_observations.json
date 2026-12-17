@@ -6403,7 +6403,12 @@
             "signal_date": "2026-11-17",
             "recorded_at": "2026-11-17T21:54:28.530672+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-18",
+            "end_date": "2026-12-16",
+            "return_20_sessions_pct": 6.383205216978838,
+            "spy_return_20_sessions_pct": -5.3595445701119075,
+            "adverse_excursion_pct": -9.938003408692941
         },
         "daily-risk-v2:Aligned daily:signal:UNFI:Daily:2026-11-17:buy": {
             "strategy": "Aligned daily",
@@ -6411,7 +6416,12 @@
             "signal_date": "2026-11-17",
             "recorded_at": "2026-11-17T21:54:28.530672+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-18",
+            "end_date": "2026-12-16",
+            "return_20_sessions_pct": 6.383205216978838,
+            "spy_return_20_sessions_pct": -5.3595445701119075,
+            "adverse_excursion_pct": -9.938003408692941
         },
         "daily-risk-v2:Daily:signal:ENR:Daily:2026-11-18:buy": {
             "strategy": "Daily",
@@ -8996,8 +9006,24 @@
             "recorded_at": "2026-12-16T21:50:00.515558+00:00",
             "policy": "daily-risk-v2",
             "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:UNFI:Daily:2026-12-16:buy": {
+            "strategy": "Daily",
+            "ticker": "UNFI",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-17T13:03:03.276743+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:UNFI:Daily:2026-12-16:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "UNFI",
+            "signal_date": "2026-12-16",
+            "recorded_at": "2026-12-17T13:03:03.276743+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-16T21:50:00.515558+00:00",
+    "updated_at": "2026-12-17T13:03:03.276743+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }
