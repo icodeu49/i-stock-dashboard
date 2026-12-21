@@ -172,7 +172,9 @@
     "ORCL": {
         "group": "Small/Mid Growth",
         "sector_etf": "IGV",
-        "gics_sector": "Information Technology"
+        "gics_sector": "Information Technology",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #2 XLK; ranked by 21-session RS vs SPY"
     },
     "PLTR": {
         "group": "Small/Mid Growth",
@@ -1054,5 +1056,61 @@
         "gics_sector": "Communication Services",
         "source": "sector_scan",
         "selection_reason": "Top-five stock in sector #3 XLC; ranked by 21-session RS vs SPY"
+    },
+    "PINS": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLC",
+        "gics_sector": "Communication Services",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+    },
+    "QCOM": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLK",
+        "gics_sector": "Information Technology",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #2 XLK; ranked by 21-session RS vs SPY"
+    },
+    "GE": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLI",
+        "gics_sector": "Industrials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+    },
+    "CAT": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLI",
+        "gics_sector": "Industrials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+    },
+    "LMT": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLI",
+        "gics_sector": "Industrials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+    },
+    "HON": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLI",
+        "gics_sector": "Industrials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+    },
+    "URI": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLI",
+        "gics_sector": "Industrials",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+    },
+    "BKNG": {
+        "group": "Sector Leaders",
+        "sector_etf": "XLY",
+        "gics_sector": "Consumer Discretionary",
+        "source": "sector_scan",
+        "selection_reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY"
     }
 }
