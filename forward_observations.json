@@ -10203,8 +10203,32 @@
             "recorded_at": "2026-12-21T21:47:50.070253+00:00",
             "policy": "daily-risk-v2",
             "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:GE:Daily:2026-12-21:buy": {
+            "strategy": "Daily",
+            "ticker": "GE",
+            "signal_date": "2026-12-21",
+            "recorded_at": "2026-12-22T13:05:31.238147+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:GE:Daily:2026-12-21:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "GE",
+            "signal_date": "2026-12-21",
+            "recorded_at": "2026-12-22T13:05:31.238147+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:HON:Daily:2026-12-21:buy": {
+            "strategy": "Daily",
+            "ticker": "HON",
+            "signal_date": "2026-12-21",
+            "recorded_at": "2026-12-22T13:05:31.238147+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-21T21:47:50.070253+00:00",
+    "updated_at": "2026-12-22T13:05:31.238147+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }

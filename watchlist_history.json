@@ -1035,7 +1035,7 @@
                     "first_selected_asof": "2026-10-27",
                     "last_selected_asof": "2026-12-21",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+14.84%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+15.05%)",
                     "sector_etf": null
                 },
                 "sector_scan": {
@@ -3108,7 +3108,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #1 XLC; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "QCOM": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3122,7 +3129,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #2 XLK; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #2 XLK; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "mixed"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "GE": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3136,7 +3150,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bullish",
+                "Weekly": "bullish",
+                "Monthly": "bullish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "CAT": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3150,7 +3171,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "LMT": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3164,7 +3192,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bullish",
+                "Weekly": "bullish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "HON": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3178,7 +3213,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bullish",
+                "Weekly": "bearish",
+                "Monthly": "bullish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "URI": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3192,7 +3234,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #3 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         },
         "BKNG": {
             "first_observed_at": "2026-12-21T21:54:30.579725+00:00",
@@ -3206,7 +3255,14 @@
                 }
             },
             "added_at": "2026-12-21T21:54:30.579725+00:00",
-            "addition_reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-21",
+            "trend_policy": "daily-risk-v2"
         }
     },
     "events": [
@@ -10842,5 +10898,5 @@
             "reason": "Top-five stock in sector #4 XLY; ranked by 21-session RS vs SPY"
         }
     ],
-    "updated_at": "2026-12-21T21:54:30.579725+00:00"
+    "updated_at": "2026-12-22T13:05:31.219893+00:00"
 }
