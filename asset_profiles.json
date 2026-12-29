@@ -3912,6 +3912,14 @@
                 "market_cap": 29463808000.0,
                 "currency": "USD",
                 "quote_type": "EQUITY"
+            },
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:02:36.318818+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 29215553536.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
             }
         }
     },
@@ -19164,6 +19172,14 @@
                 "market_cap": 692268224.0,
                 "currency": "USD",
                 "quote_type": "EQUITY"
+            },
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:03:18.520478+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 698813312.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
             }
         }
     },
@@ -26563,6 +26579,14 @@
             },
             "2026-12-24": {
                 "observed_at": "2026-12-24T19:34:55.474332+00:00",
+                "source": "Yahoo Finance",
+                "status": "unavailable",
+                "market_cap": null,
+                "currency": null,
+                "quote_type": null
+            },
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:03:38.292560+00:00",
                 "source": "Yahoo Finance",
                 "status": "unavailable",
                 "market_cap": null,
@@ -49668,6 +49692,14 @@
                 "market_cap": 49445933056.0,
                 "currency": "USD",
                 "quote_type": "EQUITY"
+            },
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:04:37.743934+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 50040049664.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
             }
         }
     },
@@ -62488,6 +62520,14 @@
                 "market_cap": 1248877477888.0,
                 "currency": "USD",
                 "quote_type": "EQUITY"
+            },
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:05:34.347632+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 1251745464320.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
             }
         }
     },
@@ -66338,6 +66378,30 @@
                 "source": "Yahoo Finance",
                 "status": "available",
                 "market_cap": 112730234880.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
+            }
+        }
+    },
+    "DLR": {
+        "observations": {
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:06:13.575109+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 67631345664.0,
+                "currency": "USD",
+                "quote_type": "EQUITY"
+            }
+        }
+    },
+    "ETN": {
+        "observations": {
+            "2026-12-28": {
+                "observed_at": "2026-12-29T13:06:15.325114+00:00",
+                "source": "Yahoo Finance",
+                "status": "available",
+                "market_cap": 130563194880.0,
                 "currency": "USD",
                 "quote_type": "EQUITY"
             }

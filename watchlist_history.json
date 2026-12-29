@@ -452,9 +452,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-19",
                     "last_selected_asof": "2026-12-24",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+4.65%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-28"
                 }
             },
             "trends": {
@@ -827,9 +828,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-24",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+5.51%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-28"
                 }
             },
             "trends": {
@@ -1749,9 +1751,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-21",
                     "last_selected_asof": "2026-12-24",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+5.95%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-28"
                 }
             },
             "trends": {
@@ -1866,9 +1869,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-21",
                     "last_selected_asof": "2026-12-24",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+5.81%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-28"
                 }
             },
             "trends": {
@@ -3299,7 +3303,14 @@
                 }
             },
             "added_at": "2026-12-28T23:32:04.969363+00:00",
-            "addition_reason": "Top-five stock in sector #2 XLRE; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #2 XLRE; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-28",
+            "trend_policy": "daily-risk-v2"
         },
         "ETN": {
             "first_observed_at": "2026-12-28T23:32:04.969363+00:00",
@@ -3313,7 +3324,14 @@
                 }
             },
             "added_at": "2026-12-28T23:32:04.969363+00:00",
-            "addition_reason": "Top-five stock in sector #5 XLI; ranked by 21-session RS vs SPY"
+            "addition_reason": "Top-five stock in sector #5 XLI; ranked by 21-session RS vs SPY",
+            "trends": {
+                "Daily": "bearish",
+                "Weekly": "bearish",
+                "Monthly": "bearish"
+            },
+            "trend_asof": "2026-12-28",
+            "trend_policy": "daily-risk-v2"
         }
     },
     "events": [
@@ -11693,7 +11711,35 @@
             "source": "sector_scan",
             "asof": "2026-12-28",
             "observed_at": "2026-12-28T23:32:04.969363+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "TSLA",
+            "source": "momentum_scan",
+            "asof": "2026-12-28",
+            "observed_at": "2026-12-29T13:02:20.159965+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "UPST",
+            "source": "momentum_scan",
+            "asof": "2026-12-28",
+            "observed_at": "2026-12-29T13:02:20.159965+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "SOFI",
+            "source": "momentum_scan",
+            "asof": "2026-12-28",
+            "observed_at": "2026-12-29T13:02:20.159965+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "HOOD",
+            "source": "momentum_scan",
+            "asof": "2026-12-28",
+            "observed_at": "2026-12-29T13:02:20.159965+00:00"
         }
     ],
-    "updated_at": "2026-12-28T23:32:04.969363+00:00"
+    "updated_at": "2026-12-29T13:06:19.967919+00:00"
 }

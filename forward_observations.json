@@ -7339,7 +7339,12 @@
             "signal_date": "2026-11-27",
             "recorded_at": "2026-11-27T20:01:52.687029+00:00",
             "policy": "daily-risk-v2",
-            "status": "awaiting_future_prices"
+            "status": "complete",
+            "entry_date": "2026-11-30",
+            "end_date": "2026-12-28",
+            "return_20_sessions_pct": 14.438090077539423,
+            "spy_return_20_sessions_pct": 0.9480835701415558,
+            "adverse_excursion_pct": 0.0
         },
         "daily-risk-v2:Weekly:signal:FLYW:Weekly:2026-11-27:buy": {
             "strategy": "Weekly",
@@ -11073,8 +11078,24 @@
             "recorded_at": "2026-12-28T23:31:15.583519+00:00",
             "policy": "daily-risk-v2",
             "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Daily:signal:BRK-B:Daily:2026-12-28:buy": {
+            "strategy": "Daily",
+            "ticker": "BRK-B",
+            "signal_date": "2026-12-28",
+            "recorded_at": "2026-12-29T13:06:19.997499+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
+        },
+        "daily-risk-v2:Aligned daily:signal:BRK-B:Daily:2026-12-28:buy": {
+            "strategy": "Aligned daily",
+            "ticker": "BRK-B",
+            "signal_date": "2026-12-28",
+            "recorded_at": "2026-12-29T13:06:19.997499+00:00",
+            "policy": "daily-risk-v2",
+            "status": "awaiting_future_prices"
         }
     },
-    "updated_at": "2026-12-28T23:31:15.583519+00:00",
+    "updated_at": "2026-12-29T13:06:19.997499+00:00",
     "method": "First open after observation, 20-session close; fees 0.10% and slippage 0.05% each side. Cohorts may overlap; no portfolio allocation or stops."
 }
