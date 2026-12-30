@@ -16,7 +16,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "VLO": {
@@ -35,7 +35,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PSX": {
@@ -54,7 +54,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "XOM": {
@@ -73,7 +73,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "WMB": {
@@ -92,7 +92,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AMD": {
@@ -120,7 +120,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CSCO": {
@@ -140,7 +140,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MSFT": {
@@ -156,9 +156,9 @@
                 },
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.67%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.71%)",
                     "sector_etf": null
                 }
             },
@@ -167,7 +167,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NOW": {
@@ -187,7 +187,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NVDA": {
@@ -203,11 +203,10 @@
                 },
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-19",
-                    "last_selected_asof": "2026-12-23",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+14.22%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-24"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.29%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -215,7 +214,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ISRG": {
@@ -231,11 +230,11 @@
                 }
             },
             "trends": {
-                "Daily": "bullish",
+                "Daily": "mixed",
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TMO": {
@@ -255,7 +254,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AMGN": {
@@ -275,7 +274,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ABBV": {
@@ -295,7 +294,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "LLY": {
@@ -315,7 +314,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PM": {
@@ -335,7 +334,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MO": {
@@ -355,7 +354,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PG": {
@@ -375,7 +374,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "WMT": {
@@ -391,11 +390,11 @@
                 }
             },
             "trends": {
-                "Daily": "bullish",
+                "Daily": "mixed",
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "COST": {
@@ -415,7 +414,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TJX": {
@@ -435,7 +434,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TSLA": {
@@ -463,7 +462,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AMZN": {
@@ -490,7 +489,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "HD": {
@@ -510,7 +509,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NKE": {
@@ -530,7 +529,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ZS": {
@@ -538,9 +537,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.63%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+7.66%)",
                     "sector_etf": null
                 }
             },
@@ -549,7 +548,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "WING": {
@@ -557,9 +556,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+5.12%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+7.18%)",
                     "sector_etf": null
                 }
             },
@@ -568,7 +567,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AFRM": {
@@ -588,7 +587,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SHOP": {
@@ -596,9 +595,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.09%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.03%)",
                     "sector_etf": null
                 }
             },
@@ -607,7 +606,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SPOT": {
@@ -615,9 +614,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.25%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.67%)",
                     "sector_etf": null
                 }
             },
@@ -626,7 +625,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MELI": {
@@ -645,7 +644,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PLTR": {
@@ -653,9 +652,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.72%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+3.48%)",
                     "sector_etf": null
                 }
             },
@@ -664,7 +663,7 @@
                 "Weekly": "bullish",
                 "Monthly": "mixed"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TEAM": {
@@ -672,9 +671,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (-0.30%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.30%)",
                     "sector_etf": null
                 }
             },
@@ -683,7 +682,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "OKTA": {
@@ -691,9 +690,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+8.15%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+12.44%)",
                     "sector_etf": null
                 }
             },
@@ -702,7 +701,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "RBLX": {
@@ -710,9 +709,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.15%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+4.80%)",
                     "sector_etf": null
                 }
             },
@@ -721,7 +720,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SNOW": {
@@ -729,9 +728,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.26%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+4.18%)",
                     "sector_etf": null
                 }
             },
@@ -740,7 +739,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MDB": {
@@ -748,9 +747,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.82%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.00%)",
                     "sector_etf": null
                 }
             },
@@ -759,7 +758,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "U": {
@@ -767,11 +766,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-28",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+7.71%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-29"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+3.30%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -779,7 +777,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CELH": {
@@ -799,7 +797,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DDOG": {
@@ -807,11 +805,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-21",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+15.99%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-22"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+3.05%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -819,7 +816,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "UPST": {
@@ -839,7 +836,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DKNG": {
@@ -847,9 +844,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.81%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.58%)",
                     "sector_etf": null
                 }
             },
@@ -858,7 +855,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BABA": {
@@ -878,7 +875,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NFLX": {
@@ -904,7 +901,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AI": {
@@ -924,7 +921,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DUOL": {
@@ -944,7 +941,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PANW": {
@@ -952,9 +949,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.93%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+6.09%)",
                     "sector_etf": null
                 }
             },
@@ -963,7 +960,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NET": {
@@ -971,9 +968,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (-0.12%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+7.31%)",
                     "sector_etf": null
                 }
             },
@@ -982,7 +979,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ABAT": {
@@ -993,7 +990,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "APLD": {
@@ -1004,7 +1001,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "APO": {
@@ -1015,7 +1012,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ARM": {
@@ -1035,7 +1032,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AVGO": {
@@ -1043,11 +1040,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-27",
-                    "last_selected_asof": "2026-12-28",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+3.53%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-29"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.22%)",
+                    "sector_etf": null
                 },
                 "sector_scan": {
                     "first_selected_asof": "2026-12-21",
@@ -1063,7 +1059,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BE": {
@@ -1074,7 +1070,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CCJ": {
@@ -1085,7 +1081,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CDNS": {
@@ -1096,7 +1092,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CRWV": {
@@ -1107,7 +1103,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "FLEX": {
@@ -1118,7 +1114,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "GEV": {
@@ -1126,11 +1122,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-29",
-                    "last_selected_asof": "2026-12-22",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+13.18%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-23"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.98%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -1138,7 +1133,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "INTC": {
@@ -1149,7 +1144,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "IONQ": {
@@ -1160,7 +1155,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "IOT": {
@@ -1171,7 +1166,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "LUMN": {
@@ -1182,7 +1177,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "META": {
@@ -1208,7 +1203,7 @@
                 "Weekly": "bullish",
                 "Monthly": "mixed"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MRVL": {
@@ -1219,7 +1214,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MU": {
@@ -1230,7 +1225,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MVST": {
@@ -1241,7 +1236,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NAK": {
@@ -1252,7 +1247,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NBIS": {
@@ -1263,7 +1258,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NVTS": {
@@ -1274,7 +1269,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ODFL": {
@@ -1285,7 +1280,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "OKLO": {
@@ -1296,7 +1291,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ORCL": {
@@ -1316,7 +1311,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "POWI": {
@@ -1327,7 +1322,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "QUBT": {
@@ -1338,7 +1333,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "RDDT": {
@@ -1349,7 +1344,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "RGTI": {
@@ -1360,7 +1355,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SNPS": {
@@ -1371,7 +1366,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SOUN": {
@@ -1382,7 +1377,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "T": {
@@ -1402,7 +1397,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TSM": {
@@ -1422,7 +1417,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "VRT": {
@@ -1433,18 +1428,18 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SPY": {
             "first_observed_at": "2026-10-11T07:41:05.240521+00:00",
             "sources": {},
             "trends": {
-                "Daily": "bullish",
+                "Daily": "bearish",
                 "Weekly": "bullish",
                 "Monthly": "mixed"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ENR": {
@@ -1455,7 +1450,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "FTGFF": {
@@ -1466,7 +1461,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ALAB": {
@@ -1477,7 +1472,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BA": {
@@ -1488,7 +1483,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CRDO": {
@@ -1499,7 +1494,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "IRM": {
@@ -1518,7 +1513,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PATH": {
@@ -1526,9 +1521,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-12",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.55%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.99%)",
                     "sector_etf": null
                 }
             },
@@ -1537,7 +1532,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TER": {
@@ -1548,7 +1543,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "VNET": {
@@ -1559,7 +1554,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "FLYW": {
@@ -1570,7 +1565,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "UNFI": {
@@ -1581,7 +1576,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "OSCR": {
@@ -1592,7 +1587,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PARR": {
@@ -1603,7 +1598,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ICHR": {
@@ -1614,7 +1609,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "WOLF": {
@@ -1625,7 +1620,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AAPL": {
@@ -1644,7 +1639,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "GOOGL": {
@@ -1664,7 +1659,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CARD": {
@@ -1672,9 +1667,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-12",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.66%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.46%)",
                     "sector_etf": null
                 }
             },
@@ -1683,7 +1678,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SMCI": {
@@ -1691,11 +1686,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-22",
-                    "last_selected_asof": "2026-12-28",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.57%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-29"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.35%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -1703,7 +1697,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NCLH": {
@@ -1719,11 +1713,11 @@
                 }
             },
             "trends": {
-                "Daily": "bearish",
+                "Daily": "bullish",
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TTD": {
@@ -1743,7 +1737,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SOFI": {
@@ -1763,7 +1757,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "RCL": {
@@ -1771,11 +1765,10 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-12",
-                    "last_selected_asof": "2026-12-14",
-                    "active": false,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (-2.70%)",
-                    "sector_etf": null,
-                    "inactive_asof": "2026-12-15"
+                    "last_selected_asof": "2026-12-30",
+                    "active": true,
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (-0.14%)",
+                    "sector_etf": null
                 }
             },
             "trends": {
@@ -1783,7 +1776,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CCL": {
@@ -1803,7 +1796,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MARA": {
@@ -1822,7 +1815,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CRWD": {
@@ -1830,9 +1823,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-22",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.74%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+7.35%)",
                     "sector_etf": null
                 }
             },
@@ -1841,7 +1834,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "COIN": {
@@ -1861,7 +1854,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "HOOD": {
@@ -1881,7 +1874,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "RIOT": {
@@ -1900,7 +1893,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AAL": {
@@ -1908,9 +1901,9 @@
             "sources": {
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-20",
-                    "last_selected_asof": "2026-12-29",
+                    "last_selected_asof": "2026-12-30",
                     "active": true,
-                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.16%)",
+                    "reason": "Top-25 five-session momentum in the configured 50-stock universe (+2.83%)",
                     "sector_etf": null
                 }
             },
@@ -1919,7 +1912,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "APP": {
@@ -1939,7 +1932,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "EOG": {
@@ -1961,7 +1954,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "LOW": {
@@ -1983,7 +1976,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "COP": {
@@ -2005,7 +1998,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "EL": {
@@ -2027,7 +2020,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PFE": {
@@ -2049,7 +2042,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "LIN": {
@@ -2067,11 +2060,11 @@
             "added_at": "2026-10-19T19:30:33.247033+00:00",
             "addition_reason": "Top-five stock in sector #4 XLB; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "bullish",
+                "Daily": "mixed",
                 "Weekly": "mixed",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ECL": {
@@ -2093,7 +2086,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "APD": {
@@ -2111,11 +2104,11 @@
             "added_at": "2026-10-19T19:30:33.247033+00:00",
             "addition_reason": "Top-five stock in sector #4 XLB; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "mixed",
+                "Daily": "bearish",
                 "Weekly": "mixed",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CTVA": {
@@ -2137,7 +2130,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SHW": {
@@ -2159,7 +2152,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SO": {
@@ -2181,7 +2174,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AEP": {
@@ -2202,7 +2195,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CEG": {
@@ -2219,11 +2212,11 @@
             "added_at": "2026-10-19T19:30:33.247033+00:00",
             "addition_reason": "Top-five stock in sector #5 XLU; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "bullish",
+                "Daily": "bearish",
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DUK": {
@@ -2245,7 +2238,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SRE": {
@@ -2266,7 +2259,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CVX": {
@@ -2288,7 +2281,7 @@
                 "Weekly": "mixed",
                 "Monthly": "mixed"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CL": {
@@ -2310,7 +2303,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "UNH": {
@@ -2332,7 +2325,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "EXC": {
@@ -2354,7 +2347,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NEE": {
@@ -2376,7 +2369,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "SBUX": {
@@ -2398,7 +2391,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MCD": {
@@ -2420,7 +2413,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "REGN": {
@@ -2442,7 +2435,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MDLZ": {
@@ -2464,7 +2457,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DOW": {
@@ -2486,7 +2479,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NUE": {
@@ -2508,7 +2501,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "HAL": {
@@ -2530,7 +2523,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PEP": {
@@ -2548,11 +2541,11 @@
             "added_at": "2026-11-06T00:20:22.649475+00:00",
             "addition_reason": "Top-five stock in sector #1 XLP; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "bullish",
+                "Daily": "bearish",
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PSA": {
@@ -2574,7 +2567,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AMT": {
@@ -2595,7 +2588,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "WY": {
@@ -2617,7 +2610,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "O": {
@@ -2635,11 +2628,11 @@
             "added_at": "2026-11-06T00:20:22.649475+00:00",
             "addition_reason": "Top-five stock in sector #3 XLRE; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "bullish",
+                "Daily": "bearish",
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PLD": {
@@ -2661,7 +2654,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CMG": {
@@ -2683,7 +2676,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MA": {
@@ -2705,7 +2698,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "V": {
@@ -2727,7 +2720,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BRK-B": {
@@ -2749,7 +2742,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BLK": {
@@ -2771,7 +2764,7 @@
                 "Weekly": "mixed",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "AXP": {
@@ -2793,7 +2786,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CCI": {
@@ -2814,7 +2807,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "VMRK": {
@@ -2836,7 +2829,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "JNJ": {
@@ -2858,7 +2851,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "MS": {
@@ -2880,7 +2873,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "D": {
@@ -2897,11 +2890,11 @@
             "added_at": "2026-11-16T23:02:27.938616+00:00",
             "addition_reason": "Top-five stock in sector #5 XLU; ranked by 21-session RS vs SPY",
             "trends": {
-                "Daily": "bullish",
+                "Daily": "mixed",
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PCG": {
@@ -2922,7 +2915,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "FE": {
@@ -2944,7 +2937,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "EQIX": {
@@ -2965,7 +2958,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CHTR": {
@@ -2986,7 +2979,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DIS": {
@@ -3007,7 +3000,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "TMUS": {
@@ -3029,7 +3022,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CMCSA": {
@@ -3051,7 +3044,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "NEM": {
@@ -3073,7 +3066,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "KO": {
@@ -3095,7 +3088,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "VZ": {
@@ -3116,7 +3109,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "PINS": {
@@ -3138,7 +3131,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "QCOM": {
@@ -3160,7 +3153,7 @@
                 "Weekly": "bearish",
                 "Monthly": "mixed"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "GE": {
@@ -3181,7 +3174,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "CAT": {
@@ -3202,7 +3195,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "LMT": {
@@ -3223,7 +3216,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "HON": {
@@ -3245,7 +3238,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bullish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "URI": {
@@ -3266,7 +3259,7 @@
                 "Weekly": "bullish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "BKNG": {
@@ -3288,7 +3281,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "DLR": {
@@ -3309,7 +3302,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         },
         "ETN": {
@@ -3330,7 +3323,7 @@
                 "Weekly": "bearish",
                 "Monthly": "bearish"
             },
-            "trend_asof": "2026-12-29",
+            "trend_asof": "2026-12-30",
             "trend_policy": "daily-risk-v2"
         }
     },
@@ -11783,5 +11776,5 @@
             "observed_at": "2026-12-30T12:57:42.940010+00:00"
         }
     ],
-    "updated_at": "2026-12-30T18:30:59.500723+00:00"
+    "updated_at": "2026-12-30T23:17:02.537124+00:00"
 }
