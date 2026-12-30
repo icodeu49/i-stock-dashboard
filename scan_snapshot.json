@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "policy": "daily-risk-v2",
-    "generated_at": "2026-12-30T13:03:16.933904+00:00",
+    "generated_at": "2026-12-30T18:30:59.523510+00:00",
     "session": "2026-12-29",
     "coverage": "complete",
     "scanned": 178,
@@ -47,9 +47,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-18",
-                "checked_at": "2026-12-29T20:51:05.669844+00:00",
+                "checked_at": "2026-12-30T18:30:23.021055+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 51,
+                "days_until": 50,
                 "within_7_days": false
             }
         },
@@ -76,7 +76,7 @@
                 "vstop": 1365.8375018363506,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -1.105902977945547,
-                "daily_ma200_distance_pct": 16.46987693504385,
+                "daily_ma200_distance_pct": 16.469877088324747,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -90,9 +90,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-03",
-                "checked_at": "2026-12-29T20:51:06.406624+00:00",
+                "checked_at": "2026-12-30T18:30:23.646320+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 36,
+                "days_until": 35,
                 "within_7_days": false
             }
         },
@@ -133,9 +133,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:06.934706+00:00",
+                "checked_at": "2026-12-30T18:30:24.073324+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -176,9 +176,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-24",
-                "checked_at": "2026-12-29T20:51:07.484217+00:00",
+                "checked_at": "2026-12-30T18:30:24.563861+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 57,
+                "days_until": 56,
                 "within_7_days": false
             }
         },
@@ -246,7 +246,7 @@
                 "vstop": 28.49000129699707,
                 "stop_distance_pct": 6.620776521570007,
                 "daily_ma50_distance_pct": 3.2228912910728367,
-                "daily_ma200_distance_pct": 11.592626294971886,
+                "daily_ma200_distance_pct": 11.5926262551862,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -260,9 +260,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-29",
-                "checked_at": "2026-12-29T20:51:07.975057+00:00",
+                "checked_at": "2026-12-30T18:30:25.149150+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 90,
+                "days_until": 89,
                 "within_7_days": false
             }
         },
@@ -303,9 +303,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-29T20:51:08.419480+00:00",
+                "checked_at": "2026-12-30T18:30:25.630476+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 64,
+                "days_until": 63,
                 "within_7_days": false
             }
         },
@@ -346,9 +346,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:08.905928+00:00",
+                "checked_at": "2026-12-30T18:30:26.166194+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -389,9 +389,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-04",
-                "checked_at": "2026-12-29T20:51:09.531588+00:00",
+                "checked_at": "2026-12-30T18:30:26.579390+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 37,
+                "days_until": 36,
                 "within_7_days": false
             }
         },
@@ -418,7 +418,7 @@
                 "vstop": 673.2755990576492,
                 "stop_distance_pct": 7.551377785535908,
                 "daily_ma50_distance_pct": 4.7959655506454,
-                "daily_ma200_distance_pct": 25.58374106582262,
+                "daily_ma200_distance_pct": 25.5837409009144,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -432,9 +432,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:09.956389+00:00",
+                "checked_at": "2026-12-30T18:30:27.063632+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -461,7 +461,7 @@
                 "vstop": 71.54530489832533,
                 "stop_distance_pct": 6.243864254627854,
                 "daily_ma50_distance_pct": 3.3025721189158737,
-                "daily_ma200_distance_pct": 12.585697399814366,
+                "daily_ma200_distance_pct": 12.585697430897792,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -475,9 +475,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:10.422459+00:00",
+                "checked_at": "2026-12-30T18:30:27.495497+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -504,7 +504,7 @@
                 "vstop": 991.231326422025,
                 "stop_distance_pct": 5.759474505569728,
                 "daily_ma50_distance_pct": 1.5973625900156976,
-                "daily_ma200_distance_pct": 9.86973366214061,
+                "daily_ma200_distance_pct": 9.869733174130157,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -518,9 +518,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-04",
-                "checked_at": "2026-12-29T20:51:10.866255+00:00",
+                "checked_at": "2026-12-30T18:30:27.891185+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 65,
+                "days_until": 64,
                 "within_7_days": false
             }
         },
@@ -547,7 +547,7 @@
                 "vstop": 34.0911977364906,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -6.716916684531059,
-                "daily_ma200_distance_pct": -16.438268372211173,
+                "daily_ma200_distance_pct": -16.438268093254628,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -604,9 +604,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:11.326085+00:00",
+                "checked_at": "2026-12-30T18:30:28.320365+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -633,7 +633,7 @@
                 "vstop": 123.69974884036995,
                 "stop_distance_pct": 4.212676610647844,
                 "daily_ma50_distance_pct": 1.0991289009160568,
-                "daily_ma200_distance_pct": 4.4697346591419995,
+                "daily_ma200_distance_pct": 4.469734723734842,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -647,9 +647,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:11.758080+00:00",
+                "checked_at": "2026-12-30T18:30:28.840813+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -676,7 +676,7 @@
                 "vstop": 250.38600158691406,
                 "stop_distance_pct": 9.20148218745601,
                 "daily_ma50_distance_pct": 9.118687709415951,
-                "daily_ma200_distance_pct": 18.58852158351665,
+                "daily_ma200_distance_pct": 18.588521961511994,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -690,9 +690,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:12.333871+00:00",
+                "checked_at": "2026-12-30T18:30:29.299430+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -719,7 +719,7 @@
                 "vstop": 133.35237894757358,
                 "stop_distance_pct": 6.043552575812497,
                 "daily_ma50_distance_pct": 2.581050287479302,
-                "daily_ma200_distance_pct": 1.8123428877841352,
+                "daily_ma200_distance_pct": 1.8123424975191371,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -733,9 +733,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:12.747880+00:00",
+                "checked_at": "2026-12-30T18:30:29.763435+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -776,9 +776,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-23",
-                "checked_at": "2026-12-29T20:51:13.240993+00:00",
+                "checked_at": "2026-12-30T18:30:30.283778+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -805,7 +805,7 @@
                 "vstop": 19.73091627512509,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -3.0348499326463045,
-                "daily_ma200_distance_pct": -12.830086857596946,
+                "daily_ma200_distance_pct": -12.830086895105152,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -819,9 +819,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:13.731707+00:00",
+                "checked_at": "2026-12-30T18:30:30.729381+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -848,7 +848,7 @@
                 "vstop": 673.989013671875,
                 "stop_distance_pct": 1.6777745446826606,
                 "daily_ma50_distance_pct": 4.813072586405616,
-                "daily_ma200_distance_pct": 21.705047019304956,
+                "daily_ma200_distance_pct": 21.70504725088447,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -862,9 +862,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:14.194254+00:00",
+                "checked_at": "2026-12-30T18:30:31.110486+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -905,9 +905,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:14.630828+00:00",
+                "checked_at": "2026-12-30T18:30:31.626300+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -977,7 +977,7 @@
                 "vstop": 85.26482680357658,
                 "stop_distance_pct": 7.209895124689915,
                 "daily_ma50_distance_pct": 6.18935782317314,
-                "daily_ma200_distance_pct": 13.410345851758132,
+                "daily_ma200_distance_pct": 13.410345905686793,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -991,9 +991,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-03",
-                "checked_at": "2026-12-29T20:51:15.188065+00:00",
+                "checked_at": "2026-12-30T18:30:32.036047+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 36,
+                "days_until": 35,
                 "within_7_days": false
             }
         },
@@ -1021,7 +1021,7 @@
                 "vstop": 65.24100074768066,
                 "stop_distance_pct": 5.062573357426477,
                 "daily_ma50_distance_pct": 5.279438602661693,
-                "daily_ma200_distance_pct": 6.773821273936953,
+                "daily_ma200_distance_pct": 6.7738211461754405,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1035,9 +1035,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:15.726474+00:00",
+                "checked_at": "2026-12-30T18:30:32.436378+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -1078,9 +1078,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-22",
-                "checked_at": "2026-12-29T20:51:16.174216+00:00",
+                "checked_at": "2026-12-30T18:30:32.808650+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 55,
+                "days_until": 54,
                 "within_7_days": false
             }
         },
@@ -1121,9 +1121,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-01",
-                "checked_at": "2026-12-29T20:51:16.730124+00:00",
+                "checked_at": "2026-12-30T18:30:33.245813+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 34,
+                "days_until": 33,
                 "within_7_days": false
             }
         },
@@ -1150,7 +1150,7 @@
                 "vstop": 48.49999885559082,
                 "stop_distance_pct": 5.439660772343428,
                 "daily_ma50_distance_pct": 9.560396636623732,
-                "daily_ma200_distance_pct": 11.485421153543118,
+                "daily_ma200_distance_pct": 11.485421245696404,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1164,9 +1164,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:17.188027+00:00",
+                "checked_at": "2026-12-30T18:30:33.655497+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -1193,7 +1193,7 @@
                 "vstop": 216.69151560478036,
                 "stop_distance_pct": 7.586352971205504,
                 "daily_ma50_distance_pct": 5.261878663579654,
-                "daily_ma200_distance_pct": 4.687474787985657,
+                "daily_ma200_distance_pct": 4.687474929596491,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1207,9 +1207,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:17.677303+00:00",
+                "checked_at": "2026-12-30T18:30:34.195589+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -1236,7 +1236,7 @@
                 "vstop": 1012.2290283203125,
                 "stop_distance_pct": 11.154209454649559,
                 "daily_ma50_distance_pct": 2.925720155353776,
-                "daily_ma200_distance_pct": 11.409184081256951,
+                "daily_ma200_distance_pct": 11.409184148197138,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1250,9 +1250,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:18.413404+00:00",
+                "checked_at": "2026-12-30T18:30:34.703118+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -1293,9 +1293,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:18.964403+00:00",
+                "checked_at": "2026-12-30T18:30:35.121393+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -1336,9 +1336,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:19.435667+00:00",
+                "checked_at": "2026-12-30T18:30:35.535479+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -1379,9 +1379,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-04",
-                "checked_at": "2026-12-29T20:51:19.959555+00:00",
+                "checked_at": "2026-12-30T18:30:35.991625+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 37,
+                "days_until": 36,
                 "within_7_days": false
             }
         },
@@ -1422,9 +1422,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-08",
-                "checked_at": "2026-12-29T20:51:20.391574+00:00",
+                "checked_at": "2026-12-30T18:30:36.430090+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 41,
+                "days_until": 40,
                 "within_7_days": false
             }
         },
@@ -1446,12 +1446,12 @@
             "route": "alert",
             "context": {
                 "close": 323.702880859375,
-                "breakout_level": 492.4112076556116,
-                "breakout_distance_pct": -34.26167483056759,
+                "breakout_level": 492.4111761337936,
+                "breakout_distance_pct": -34.26167062231315,
                 "vstop": 314.2796410962124,
                 "stop_distance_pct": 2.9110768919156764,
                 "daily_ma50_distance_pct": 16.999715728837188,
-                "daily_ma200_distance_pct": 7.9232525732326975,
+                "daily_ma200_distance_pct": 7.923252662546565,
                 "extended": true,
                 "extension_warning": "\u26a0\ufe0f Extended \u2014 Wait for Pullback (17.00% above 50-DMA)",
                 "vstop_multiplier": 2.0,
@@ -1459,15 +1459,15 @@
                 "vstop_shield_eligible": false
             },
             "higher_timeframe_aligned": false,
-            "rs_spy": -8.414560599630105,
-            "rs_sector": 8.703610208979873,
+            "rs_spy": -8.414568174345705,
+            "rs_sector": 8.70360121847944,
             "sector_rank": "3/15",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-29T20:51:20.820775+00:00",
+                "checked_at": "2026-12-30T18:30:36.891467+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 64,
+                "days_until": 63,
                 "within_7_days": false
             }
         },
@@ -1551,9 +1551,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-18",
-                "checked_at": "2026-12-29T20:51:05.669844+00:00",
+                "checked_at": "2026-12-30T18:30:23.021055+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 51,
+                "days_until": 50,
                 "within_7_days": false
             }
         },
@@ -1594,9 +1594,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:21.553168+00:00",
+                "checked_at": "2026-12-30T18:30:37.486563+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -1637,9 +1637,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-04",
-                "checked_at": "2026-12-29T20:51:21.982381+00:00",
+                "checked_at": "2026-12-30T18:30:37.887572+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 65,
+                "days_until": 64,
                 "within_7_days": false
             }
         },
@@ -1680,9 +1680,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:22.452217+00:00",
+                "checked_at": "2026-12-30T18:30:38.355717+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -1723,9 +1723,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-15",
-                "checked_at": "2026-12-29T20:51:22.919908+00:00",
+                "checked_at": "2026-12-30T18:30:38.757800+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 76,
+                "days_until": 75,
                 "within_7_days": false
             }
         },
@@ -1752,7 +1752,7 @@
                 "vstop": 115.88866373697917,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -0.8580928144623169,
-                "daily_ma200_distance_pct": -21.550730017929652,
+                "daily_ma200_distance_pct": -21.55073026235177,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1766,9 +1766,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-11",
-                "checked_at": "2026-12-29T20:51:23.452486+00:00",
+                "checked_at": "2026-12-30T18:30:39.172974+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 72,
+                "days_until": 71,
                 "within_7_days": false
             }
         },
@@ -1809,9 +1809,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-24",
-                "checked_at": "2026-12-29T20:51:07.484217+00:00",
+                "checked_at": "2026-12-30T18:30:24.563861+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 57,
+                "days_until": 56,
                 "within_7_days": false
             }
         },
@@ -1838,7 +1838,7 @@
                 "vstop": 352.91760297196976,
                 "stop_distance_pct": 3.107351827373018,
                 "daily_ma50_distance_pct": -7.963960271546106,
-                "daily_ma200_distance_pct": -14.32234273576608,
+                "daily_ma200_distance_pct": -14.322342703071133,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1852,9 +1852,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-14",
-                "checked_at": "2026-12-29T20:51:23.982330+00:00",
+                "checked_at": "2026-12-30T18:30:39.608832+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 16,
+                "days_until": 15,
                 "within_7_days": false
             }
         },
@@ -1876,12 +1876,12 @@
             "route": "alert",
             "context": {
                 "close": 187.74000549316406,
-                "breakout_level": 379.5590783142029,
-                "breakout_distance_pct": -50.53734287505278,
+                "breakout_level": 379.55904749609795,
+                "breakout_distance_pct": -50.53733885895735,
                 "vstop": 195.54439379873241,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -5.516760456609301,
-                "daily_ma200_distance_pct": -30.437590660819957,
+                "daily_ma200_distance_pct": -30.437590419327886,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1895,9 +1895,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:24.525895+00:00",
+                "checked_at": "2026-12-30T18:30:40.177940+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -1919,8 +1919,8 @@
             "route": "alert",
             "context": {
                 "close": 28.170000076293945,
-                "breakout_level": 28.876479337698783,
-                "breakout_distance_pct": -2.446556081656792,
+                "breakout_level": 28.87647739302311,
+                "breakout_distance_pct": -2.446549511956253,
                 "vstop": 25.679959977079434,
                 "stop_distance_pct": 8.839332951617447,
                 "daily_ma50_distance_pct": 5.74665955077352,
@@ -1933,14 +1933,14 @@
             },
             "higher_timeframe_aligned": true,
             "rs_spy": 36.43938945789789,
-            "rs_sector": 20.969844767986157,
+            "rs_sector": 20.96985581030344,
             "sector_rank": "1/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:25.119293+00:00",
+                "checked_at": "2026-12-30T18:30:40.605992+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -1981,9 +1981,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:25.577875+00:00",
+                "checked_at": "2026-12-30T18:30:41.067371+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -2026,9 +2026,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-23",
-                "checked_at": "2026-12-29T20:51:26.048856+00:00",
+                "checked_at": "2026-12-30T18:30:41.467785+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -2069,9 +2069,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:26.487888+00:00",
+                "checked_at": "2026-12-30T18:30:41.896817+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -2112,9 +2112,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-04",
-                "checked_at": "2026-12-29T20:51:27.079158+00:00",
+                "checked_at": "2026-12-30T18:30:42.337278+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 37,
+                "days_until": 36,
                 "within_7_days": false
             }
         },
@@ -2155,9 +2155,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:27.682985+00:00",
+                "checked_at": "2026-12-30T18:30:42.840828+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -2198,9 +2198,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:28.188642+00:00",
+                "checked_at": "2026-12-30T18:30:43.297991+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -2241,9 +2241,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-29",
-                "checked_at": "2026-12-29T20:51:28.590954+00:00",
+                "checked_at": "2026-12-30T18:30:43.740508+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 31,
+                "days_until": 30,
                 "within_7_days": false
             }
         },
@@ -2284,9 +2284,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:29.017488+00:00",
+                "checked_at": "2026-12-30T18:30:44.114223+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -2327,9 +2327,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-24",
-                "checked_at": "2026-12-29T20:51:29.476886+00:00",
+                "checked_at": "2026-12-30T18:30:44.640935+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 57,
+                "days_until": 56,
                 "within_7_days": false
             }
         },
@@ -2351,12 +2351,12 @@
             "route": "alert",
             "context": {
                 "close": 319.3751525878906,
-                "breakout_level": 356.47494734705356,
-                "breakout_distance_pct": -10.407405915974133,
+                "breakout_level": 356.4749781402157,
+                "breakout_distance_pct": -10.40741365519693,
                 "vstop": 329.93178093086357,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.9257377825985,
-                "daily_ma200_distance_pct": 5.968885803490842,
+                "daily_ma200_distance_pct": 5.968886622441727,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2364,15 +2364,15 @@
                 "vstop_shield_eligible": false
             },
             "higher_timeframe_aligned": false,
-            "rs_spy": 25.412590759037545,
-            "rs_sector": 16.178952207311028,
+            "rs_spy": 25.412605155018685,
+            "rs_sector": 16.178965543372392,
             "sector_rank": "2/16",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:29.975518+00:00",
+                "checked_at": "2026-12-30T18:30:45.076713+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -2394,12 +2394,12 @@
             "route": "alert",
             "context": {
                 "close": 28.639999389648438,
-                "breakout_level": 33.32201714868366,
-                "breakout_distance_pct": -14.050823328443618,
+                "breakout_level": 33.3220209678698,
+                "breakout_distance_pct": -14.050833179463872,
                 "vstop": 29.85892240774699,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 3.2228912910728367,
-                "daily_ma200_distance_pct": 11.592626294971886,
+                "daily_ma200_distance_pct": 11.5926262551862,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2413,9 +2413,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-29",
-                "checked_at": "2026-12-29T20:51:07.975057+00:00",
+                "checked_at": "2026-12-30T18:30:25.149150+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 90,
+                "days_until": 89,
                 "within_7_days": false
             }
         },
@@ -2457,9 +2457,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:30.567668+00:00",
+                "checked_at": "2026-12-30T18:30:45.554049+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -2500,9 +2500,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-02",
-                "checked_at": "2026-12-29T20:51:31.002917+00:00",
+                "checked_at": "2026-12-30T18:30:46.060572+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 63,
+                "days_until": 62,
                 "within_7_days": false
             }
         },
@@ -2543,9 +2543,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:31.471443+00:00",
+                "checked_at": "2026-12-30T18:30:46.445717+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -2587,9 +2587,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-29T20:51:08.419480+00:00",
+                "checked_at": "2026-12-30T18:30:25.630476+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 64,
+                "days_until": 63,
                 "within_7_days": false
             }
         },
@@ -2630,9 +2630,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:31.948852+00:00",
+                "checked_at": "2026-12-30T18:30:46.990645+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -2656,10 +2656,10 @@
                 "close": 162.94000244140625,
                 "breakout_level": 383.8913258308266,
                 "breakout_distance_pct": -57.55569571967596,
-                "vstop": 168.53385189604742,
+                "vstop": 168.5338518960474,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 6.737848075411747,
-                "daily_ma200_distance_pct": 13.217895423707994,
+                "daily_ma200_distance_pct": 13.217894973036092,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2673,9 +2673,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-17",
-                "checked_at": "2026-12-29T20:51:32.400669+00:00",
+                "checked_at": "2026-12-30T18:30:47.374706+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 50,
+                "days_until": 49,
                 "within_7_days": false
             }
         },
@@ -2716,9 +2716,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-02",
-                "checked_at": "2026-12-29T20:51:32.836188+00:00",
+                "checked_at": "2026-12-30T18:30:47.819640+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 63,
+                "days_until": 62,
                 "within_7_days": false
             }
         },
@@ -2759,9 +2759,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:33.396587+00:00",
+                "checked_at": "2026-12-30T18:30:48.342607+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -2802,9 +2802,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:33.794580+00:00",
+                "checked_at": "2026-12-30T18:30:48.766816+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -2831,7 +2831,7 @@
                 "vstop": 375.760143674426,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -3.391707415092007,
-                "daily_ma200_distance_pct": 16.031442485420033,
+                "daily_ma200_distance_pct": 16.031442539973927,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -2845,9 +2845,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:34.234858+00:00",
+                "checked_at": "2026-12-30T18:30:49.220723+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -2874,7 +2874,7 @@
                 "vstop": 250.83630697438898,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 2.4943299031914337,
-                "daily_ma200_distance_pct": 21.05764456670911,
+                "daily_ma200_distance_pct": 21.05764452400971,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -2888,9 +2888,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:34.753402+00:00",
+                "checked_at": "2026-12-30T18:30:49.694745+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -2917,7 +2917,7 @@
                 "vstop": 165.3431089489904,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -1.3204047283309432,
-                "daily_ma200_distance_pct": 4.258732664321752,
+                "daily_ma200_distance_pct": 4.258732562466383,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -2931,9 +2931,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-29",
-                "checked_at": "2026-12-29T20:51:35.177571+00:00",
+                "checked_at": "2026-12-30T18:30:50.123410+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 31,
+                "days_until": 30,
                 "within_7_days": false
             }
         },
@@ -2955,12 +2955,12 @@
             "route": "alert",
             "context": {
                 "close": 67.16096496582031,
-                "breakout_level": 78.33778750534317,
-                "breakout_distance_pct": -14.267472819245153,
+                "breakout_level": 78.33779535025779,
+                "breakout_distance_pct": -14.267481404684057,
                 "vstop": 68.63997020100194,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 6.5446502268235704,
-                "daily_ma200_distance_pct": 4.321631385619473,
+                "daily_ma200_distance_pct": 4.321631552862759,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -2974,9 +2974,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:35.623313+00:00",
+                "checked_at": "2026-12-30T18:30:50.585863+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -3003,7 +3003,7 @@
                 "vstop": 97.50199737548829,
                 "stop_distance_pct": 0.6399672837123288,
                 "daily_ma50_distance_pct": 24.193590387948934,
-                "daily_ma200_distance_pct": 26.41569924854177,
+                "daily_ma200_distance_pct": 26.415699067845466,
                 "extended": true,
                 "extension_warning": "\u26a0\ufe0f Extended \u2014 Wait for Pullback (24.19% above 50-DMA)",
                 "vstop_multiplier": 2.0,
@@ -3017,9 +3017,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:36.233237+00:00",
+                "checked_at": "2026-12-30T18:30:51.067315+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -3046,7 +3046,7 @@
                 "vstop": 469.30834404950326,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 3.077063709127217,
-                "daily_ma200_distance_pct": 21.583245746505565,
+                "daily_ma200_distance_pct": 21.58324555719162,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -3060,9 +3060,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:36.921723+00:00",
+                "checked_at": "2026-12-30T18:30:51.550969+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -3089,7 +3089,7 @@
                 "vstop": 191.00003906489363,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.2748239188317445,
-                "daily_ma200_distance_pct": 2.7331464183227627,
+                "daily_ma200_distance_pct": 2.7331463749547424,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -3098,14 +3098,14 @@
             },
             "higher_timeframe_aligned": false,
             "rs_spy": 2.852950652162911,
-            "rs_sector": -8.80855210686179,
+            "rs_sector": -8.808543782763302,
             "sector_rank": "12/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-04",
-                "checked_at": "2026-12-29T20:51:37.353823+00:00",
+                "checked_at": "2026-12-30T18:30:51.959817+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 37,
+                "days_until": 36,
                 "within_7_days": false
             }
         },
@@ -3132,7 +3132,7 @@
                 "vstop": 77.20892654335535,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 3.3025721189158737,
-                "daily_ma200_distance_pct": 12.585697399814366,
+                "daily_ma200_distance_pct": 12.585697430897792,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3141,14 +3141,14 @@
             },
             "higher_timeframe_aligned": false,
             "rs_spy": 18.378131473047233,
-            "rs_sector": 4.956378397146555,
+            "rs_sector": 4.956387977729504,
             "sector_rank": "5/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:10.422459+00:00",
+                "checked_at": "2026-12-30T18:30:27.495497+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -3170,12 +3170,12 @@
             "route": "alert",
             "context": {
                 "close": 172.9600067138672,
-                "breakout_level": 171.44991202717227,
-                "breakout_distance_pct": 0.8807789218670425,
+                "breakout_level": 171.44990655349815,
+                "breakout_distance_pct": 0.8807821425658391,
                 "vstop": 163.87433719164852,
                 "stop_distance_pct": 5.253046467123093,
                 "daily_ma50_distance_pct": 3.5565799931089632,
-                "daily_ma200_distance_pct": 16.281290090227387,
+                "daily_ma200_distance_pct": 16.281290207915646,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -3184,14 +3184,14 @@
             },
             "higher_timeframe_aligned": true,
             "rs_spy": 25.24892085958974,
-            "rs_sector": 11.048155330669474,
+            "rs_sector": 11.048165467319372,
             "sector_rank": "3/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-22",
-                "checked_at": "2026-12-29T20:51:37.837443+00:00",
+                "checked_at": "2026-12-30T18:30:52.339987+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 24,
+                "days_until": 23,
                 "within_7_days": false
             }
         },
@@ -3214,12 +3214,12 @@
             "route": "alert",
             "context": {
                 "close": 1079.72998046875,
-                "breakout_level": 1063.2740282435414,
-                "breakout_distance_pct": 1.547668031767202,
+                "breakout_level": 1063.2741505570368,
+                "breakout_distance_pct": 1.5476563502547558,
                 "vstop": 1036.6325796531917,
                 "stop_distance_pct": 3.9914980222044205,
                 "daily_ma50_distance_pct": 1.5973625900156976,
-                "daily_ma200_distance_pct": 9.86973366214061,
+                "daily_ma200_distance_pct": 9.869733174130157,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -3228,14 +3228,14 @@
             },
             "higher_timeframe_aligned": true,
             "rs_spy": 22.958129785006108,
-            "rs_sector": 9.017094932427373,
+            "rs_sector": 9.017104883678906,
             "sector_rank": "4/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-04",
-                "checked_at": "2026-12-29T20:51:10.866255+00:00",
+                "checked_at": "2026-12-30T18:30:27.891185+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 65,
+                "days_until": 64,
                 "within_7_days": false
             }
         },
@@ -3276,9 +3276,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-23",
-                "checked_at": "2026-12-29T20:51:38.367160+00:00",
+                "checked_at": "2026-12-30T18:30:52.719757+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -3305,7 +3305,7 @@
                 "vstop": 28.63557502492016,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -5.978044595111423,
-                "daily_ma200_distance_pct": 0.714098318972689,
+                "daily_ma200_distance_pct": 0.7140982827018583,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -3319,9 +3319,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:38.818373+00:00",
+                "checked_at": "2026-12-30T18:30:53.263909+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -3362,9 +3362,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:11.326085+00:00",
+                "checked_at": "2026-12-30T18:30:28.320365+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -3391,7 +3391,7 @@
                 "vstop": 370.04734876867826,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -0.7426010420035327,
-                "daily_ma200_distance_pct": 3.8237110207648417,
+                "daily_ma200_distance_pct": 3.823711547483999,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3405,9 +3405,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:39.219590+00:00",
+                "checked_at": "2026-12-30T18:30:53.766603+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -3449,9 +3449,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:39.865992+00:00",
+                "checked_at": "2026-12-30T18:30:54.239706+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -3478,7 +3478,7 @@
                 "vstop": 125.97699829516125,
                 "stop_distance_pct": 3.7461846001926022,
                 "daily_ma50_distance_pct": 1.0991289009160568,
-                "daily_ma200_distance_pct": 4.4697346591419995,
+                "daily_ma200_distance_pct": 4.469734723734842,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3492,9 +3492,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-29T20:51:11.758080+00:00",
+                "checked_at": "2026-12-30T18:30:28.840813+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -3516,12 +3516,12 @@
             "route": "alert",
             "context": {
                 "close": 78.22858428955078,
-                "breakout_level": 98.6908482824876,
-                "breakout_distance_pct": -20.733699577053677,
+                "breakout_level": 98.69085601054805,
+                "breakout_distance_pct": -20.733705784059943,
                 "vstop": 78.43491776540777,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -1.1907420698572273,
-                "daily_ma200_distance_pct": -8.011193841019837,
+                "daily_ma200_distance_pct": -8.011193554525375,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -3529,15 +3529,15 @@
                 "vstop_shield_eligible": false
             },
             "higher_timeframe_aligned": false,
-            "rs_spy": 1.6148545943776682,
-            "rs_sector": -6.326068308942534,
+            "rs_spy": 1.614844948339833,
+            "rs_sector": -6.326077201168923,
             "sector_rank": "9/12",
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-29T20:51:40.320714+00:00",
+                "checked_at": "2026-12-30T18:30:54.630876+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 58,
+                "days_until": 57,
                 "within_7_days": false
             }
         },
@@ -3564,7 +3564,7 @@
                 "vstop": 87.40377343062937,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 0.807505877081842,
-                "daily_ma200_distance_pct": -1.1069302332744946,
+                "daily_ma200_distance_pct": -1.1069300559381823,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3578,9 +3578,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:40.774407+00:00",
+                "checked_at": "2026-12-30T18:30:55.045288+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -3607,7 +3607,7 @@
                 "vstop": 265.9545316423812,
                 "stop_distance_pct": 3.810440999251689,
                 "daily_ma50_distance_pct": 6.464947446390499,
-                "daily_ma200_distance_pct": 7.058397276333883,
+                "daily_ma200_distance_pct": 7.058397939384364,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3621,9 +3621,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:41.324320+00:00",
+                "checked_at": "2026-12-30T18:30:55.672986+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -3650,7 +3650,7 @@
                 "vstop": 30.019545665178395,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -9.089160113688251,
-                "daily_ma200_distance_pct": -14.793097844485848,
+                "daily_ma200_distance_pct": -14.793097921646492,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -3664,9 +3664,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:41.890300+00:00",
+                "checked_at": "2026-12-30T18:30:56.222800+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -3693,7 +3693,7 @@
                 "vstop": 32.24217589080857,
                 "stop_distance_pct": 0.09452669274060672,
                 "daily_ma50_distance_pct": -0.9989285971577092,
-                "daily_ma200_distance_pct": -9.694027844091224,
+                "daily_ma200_distance_pct": -9.69402809083535,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -3707,9 +3707,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:42.348090+00:00",
+                "checked_at": "2026-12-30T18:30:56.759195+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -3750,9 +3750,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:42.997282+00:00",
+                "checked_at": "2026-12-30T18:30:57.191278+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -3776,8 +3776,8 @@
                 "close": 182.95318603515625,
                 "breakout_level": 221.24614010116707,
                 "breakout_distance_pct": -17.30785181088401,
-                "vstop": 179.32867474397173,
-                "stop_distance_pct": 1.9811140596852097,
+                "vstop": 179.3286747174505,
+                "stop_distance_pct": 1.9811140741813962,
                 "daily_ma50_distance_pct": 7.227777200534713,
                 "daily_ma200_distance_pct": 14.563965774131749,
                 "extended": false,
@@ -3793,9 +3793,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-23",
-                "checked_at": "2026-12-29T20:51:13.240993+00:00",
+                "checked_at": "2026-12-30T18:30:30.283778+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -3822,7 +3822,7 @@
                 "vstop": 678.0279774983724,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 4.813072586405616,
-                "daily_ma200_distance_pct": 21.705047019304956,
+                "daily_ma200_distance_pct": 21.70504725088447,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -3836,9 +3836,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:14.194254+00:00",
+                "checked_at": "2026-12-30T18:30:31.110486+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -3860,8 +3860,8 @@
             "route": "alert",
             "context": {
                 "close": 315.8500061035156,
-                "breakout_level": 383.17539147743867,
-                "breakout_distance_pct": -17.57038339918735,
+                "breakout_level": 383.1754223882922,
+                "breakout_distance_pct": -17.570390048804363,
                 "vstop": 315.85399373372394,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.22411309684924,
@@ -3879,9 +3879,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-29",
-                "checked_at": "2026-12-29T20:51:43.496114+00:00",
+                "checked_at": "2026-12-30T18:30:57.590935+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 31,
+                "days_until": 30,
                 "within_7_days": false
             }
         },
@@ -3908,7 +3908,7 @@
                 "vstop": 88.53327025482469,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 6.18935782317314,
-                "daily_ma200_distance_pct": 13.410345851758132,
+                "daily_ma200_distance_pct": 13.410345905686793,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3922,9 +3922,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-03",
-                "checked_at": "2026-12-29T20:51:15.188065+00:00",
+                "checked_at": "2026-12-30T18:30:32.036047+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 36,
+                "days_until": 35,
                 "within_7_days": false
             }
         },
@@ -3951,7 +3951,7 @@
                 "vstop": 66.45300025939942,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 5.279438602661693,
-                "daily_ma200_distance_pct": 6.773821273936953,
+                "daily_ma200_distance_pct": 6.7738211461754405,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3965,9 +3965,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:15.726474+00:00",
+                "checked_at": "2026-12-30T18:30:32.436378+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         },
@@ -3989,12 +3989,12 @@
             "route": "alert",
             "context": {
                 "close": 172.1300048828125,
-                "breakout_level": 229.5804881083261,
-                "breakout_distance_pct": -25.024114069487457,
+                "breakout_level": 229.5805036141398,
+                "breakout_distance_pct": -25.024119133341305,
                 "vstop": 174.49280154340627,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -5.196366900507469,
-                "daily_ma200_distance_pct": -13.444344538593844,
+                "daily_ma200_distance_pct": -13.444344332975323,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -4008,9 +4008,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-14",
-                "checked_at": "2026-12-29T20:51:44.009256+00:00",
+                "checked_at": "2026-12-30T18:30:57.987539+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 16,
+                "days_until": 15,
                 "within_7_days": false
             }
         },
@@ -4051,9 +4051,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-22",
-                "checked_at": "2026-12-29T20:51:16.174216+00:00",
+                "checked_at": "2026-12-30T18:30:32.808650+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 55,
+                "days_until": 54,
                 "within_7_days": false
             }
         },
@@ -4094,9 +4094,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-01",
-                "checked_at": "2026-12-29T20:51:16.730124+00:00",
+                "checked_at": "2026-12-30T18:30:33.245813+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 34,
+                "days_until": 33,
                 "within_7_days": false
             }
         },
@@ -4118,8 +4118,8 @@
             "route": "alert",
             "context": {
                 "close": 25.600000381469727,
-                "breakout_level": 32.82940960928435,
-                "breakout_distance_pct": -22.021136882614243,
+                "breakout_level": 32.829411615407416,
+                "breakout_distance_pct": -22.021141647707143,
                 "vstop": 24.006999969482422,
                 "stop_distance_pct": 6.222657766600583,
                 "daily_ma50_distance_pct": 10.320656186792412,
@@ -4137,9 +4137,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-29T20:51:44.517780+00:00",
+                "checked_at": "2026-12-30T18:30:58.447225+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 30,
+                "days_until": 29,
                 "within_7_days": false
             }
         },
@@ -4161,12 +4161,12 @@
             "route": "alert",
             "context": {
                 "close": 607.0499877929688,
-                "breakout_level": 679.2449037629747,
-                "breakout_distance_pct": -10.62870189677546,
+                "breakout_level": 679.2449661781178,
+                "breakout_distance_pct": -10.628710109014994,
                 "vstop": 608.7111337922983,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": 4.493794223090256,
-                "daily_ma200_distance_pct": 12.735137039173082,
+                "daily_ma200_distance_pct": 12.735137255568251,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -4180,9 +4180,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-29T20:51:45.534520+00:00",
+                "checked_at": "2026-12-30T18:30:58.819238+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -4209,7 +4209,7 @@
                 "vstop": 1061.8307927674384,
                 "stop_distance_pct": 1.6604816659285548,
                 "daily_ma50_distance_pct": 2.925720155353776,
-                "daily_ma200_distance_pct": 11.409184081256951,
+                "daily_ma200_distance_pct": 11.409184148197138,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -4223,9 +4223,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-27",
-                "checked_at": "2026-12-29T20:51:18.413404+00:00",
+                "checked_at": "2026-12-30T18:30:34.703118+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 29,
+                "days_until": 28,
                 "within_7_days": false
             }
         },
@@ -4247,12 +4247,12 @@
             "route": "alert",
             "context": {
                 "close": 162.83572387695312,
-                "breakout_level": 204.4944623317989,
-                "breakout_distance_pct": -20.371572892400923,
+                "breakout_level": 204.49447823365222,
+                "breakout_distance_pct": -20.371579084448655,
                 "vstop": 171.76813919018517,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -0.18969060724970657,
-                "daily_ma200_distance_pct": -5.086359206201896,
+                "daily_ma200_distance_pct": -5.0863593263665186,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -4438,9 +4438,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-29T20:51:08.419480+00:00",
+                "checked_at": "2026-12-30T18:30:25.630476+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 64,
+                "days_until": 63,
                 "within_7_days": false
             }
         },
@@ -4467,7 +4467,7 @@
                 "vstop": 350.90401875699445,
                 "stop_distance_pct": 7.096972096188717,
                 "daily_ma50_distance_pct": 3.781465137281554,
-                "daily_ma200_distance_pct": 20.189163713712777,
+                "daily_ma200_distance_pct": 20.189163801248135,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -4510,7 +4510,7 @@
                 "vstop": 242.2998587373476,
                 "stop_distance_pct": 7.466162654370681,
                 "daily_ma50_distance_pct": 2.4943299031914337,
-                "daily_ma200_distance_pct": 21.05764456670911,
+                "daily_ma200_distance_pct": 21.05764452400971,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -4524,9 +4524,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-29T20:51:34.753402+00:00",
+                "checked_at": "2026-12-30T18:30:49.694745+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 35,
+                "days_until": 34,
                 "within_7_days": false
             }
         },
@@ -4553,7 +4553,7 @@
                 "vstop": 122.12599639892578,
                 "stop_distance_pct": 9.502779428913096,
                 "daily_ma50_distance_pct": 24.193590387948934,
-                "daily_ma200_distance_pct": 26.41569924854177,
+                "daily_ma200_distance_pct": 26.415699067845466,
                 "extended": true,
                 "extension_warning": "\u26a0\ufe0f Extended \u2014 Wait for Pullback (24.19% above 50-DMA)",
                 "vstop_multiplier": 3.0,
@@ -4567,9 +4567,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-29T20:51:36.233237+00:00",
+                "checked_at": "2026-12-30T18:30:51.067315+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 43,
+                "days_until": 42,
                 "within_7_days": false
             }
         },
@@ -4639,7 +4639,7 @@
                 "vstop": 275.50127839087725,
                 "stop_distance_pct": 5.045404121626588,
                 "daily_ma50_distance_pct": 6.464947446390499,
-                "daily_ma200_distance_pct": 7.058397276333883,
+                "daily_ma200_distance_pct": 7.058397939384364,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -4653,9 +4653,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-29T20:51:41.324320+00:00",
+                "checked_at": "2026-12-30T18:30:55.672986+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 44,
+                "days_until": 43,
                 "within_7_days": false
             }
         }
