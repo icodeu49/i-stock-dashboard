@@ -479,9 +479,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.62%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 }
             },
             "trends": {
@@ -634,9 +635,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.33%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 }
             },
             "trends": {
@@ -884,9 +886,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-09",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (-0.06%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 },
                 "sector_scan": {
                     "first_selected_asof": "2026-12-28",
@@ -1186,9 +1189,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-13",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (-0.06%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 },
                 "sector_scan": {
                     "first_selected_asof": "2026-12-07",
@@ -1629,9 +1633,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-12",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+0.41%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 }
             },
             "trends": {
@@ -1805,9 +1810,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-11-02",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+3.72%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 }
             },
             "trends": {
@@ -1883,9 +1889,10 @@
                 "momentum_scan": {
                     "first_selected_asof": "2026-10-28",
                     "last_selected_asof": "2026-12-29",
-                    "active": true,
+                    "active": false,
                     "reason": "Top-25 five-session momentum in the configured 50-stock universe (+1.48%)",
-                    "sector_etf": null
+                    "sector_etf": null,
+                    "inactive_asof": "2026-12-30"
                 }
             },
             "trends": {
@@ -11774,7 +11781,56 @@
             "source": "momentum_scan",
             "asof": "2026-12-29",
             "observed_at": "2026-12-30T12:57:42.940010+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "AMZN",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "MELI",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "NFLX",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "META",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "AAPL",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "MARA",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
+        },
+        {
+            "type": "selection_lost",
+            "ticker": "RIOT",
+            "source": "momentum_scan",
+            "asof": "2026-12-30",
+            "observed_at": "2026-12-31T12:58:24.350865+00:00"
         }
     ],
-    "updated_at": "2026-12-30T23:17:02.537124+00:00"
+    "updated_at": "2026-12-31T13:01:42.538179+00:00"
 }
