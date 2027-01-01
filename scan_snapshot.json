@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "policy": "daily-risk-v2",
-    "generated_at": "2027-01-01T13:03:21.178999+00:00",
+    "generated_at": "2027-01-01T18:55:42.167361+00:00",
     "session": "2026-12-31",
     "coverage": "complete",
     "scanned": 178,
@@ -128,7 +128,7 @@
             },
             "higher_timeframe_aligned": false,
             "rs_spy": -55.48880847281386,
-            "rs_sector": -38.77835520890651,
+            "rs_sector": -38.77836115240526,
             "sector_rank": "14/15",
             "earnings": {
                 "status": "provider_reported",
@@ -176,9 +176,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-17",
-                "checked_at": "2026-12-31T20:35:16.999894+00:00",
+                "checked_at": "2027-01-01T18:55:31.759553+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 48,
+                "days_until": 47,
                 "within_7_days": false
             }
         },
@@ -262,9 +262,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-31T18:48:47.184674+00:00",
+                "checked_at": "2027-01-01T18:55:32.370033+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -305,9 +305,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-31T18:48:21.694724+00:00",
+                "checked_at": "2027-01-01T18:55:32.807753+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 62,
+                "days_until": 61,
                 "within_7_days": false
             }
         },
@@ -377,7 +377,7 @@
                 "vstop": 649.4199951171875,
                 "stop_distance_pct": 2.136826550698646,
                 "daily_ma50_distance_pct": 1.4874387631509256,
-                "daily_ma200_distance_pct": 17.870490155861816,
+                "daily_ma200_distance_pct": 17.870489964182568,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -391,9 +391,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-31T18:48:28.873301+00:00",
+                "checked_at": "2027-01-01T18:55:33.281609+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -417,10 +417,10 @@
                 "close": 386.8500061035156,
                 "breakout_level": 492.4112076556116,
                 "breakout_distance_pct": -21.43761147409232,
-                "vstop": 351.7096389322441,
-                "stop_distance_pct": 9.083718913492392,
+                "vstop": 351.70963893224416,
+                "stop_distance_pct": 9.083718913492376,
                 "daily_ma50_distance_pct": 12.978292618893772,
-                "daily_ma200_distance_pct": 4.707653776510923,
+                "daily_ma200_distance_pct": 4.707653906245435,
                 "extended": true,
                 "extension_warning": "\u26a0\ufe0f Extended \u2014 Wait for Pullback (12.98% above 50-DMA)",
                 "vstop_multiplier": 3.0,
@@ -434,9 +434,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-31T18:48:35.144633+00:00",
+                "checked_at": "2027-01-01T18:55:33.746230+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 62,
+                "days_until": 61,
                 "within_7_days": false
             }
         },
@@ -477,9 +477,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-04",
-                "checked_at": "2026-12-31T18:48:36.262661+00:00",
+                "checked_at": "2027-01-01T18:55:34.259625+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 63,
+                "days_until": 62,
                 "within_7_days": false
             }
         },
@@ -506,7 +506,7 @@
                 "vstop": 1365.8375018363506,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -3.0445831354510906,
-                "daily_ma200_distance_pct": 14.05792371323904,
+                "daily_ma200_distance_pct": 14.057923922706461,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -520,9 +520,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-03",
-                "checked_at": "2026-12-31T18:48:19.518245+00:00",
+                "checked_at": "2027-01-01T18:55:34.680975+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 34,
+                "days_until": 33,
                 "within_7_days": false
             }
         },
@@ -565,9 +565,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-31T18:48:20.234004+00:00",
+                "checked_at": "2027-01-01T18:55:35.229472+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 40,
+                "days_until": 39,
                 "within_7_days": false
             }
         },
@@ -738,9 +738,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-31T18:48:42.832765+00:00",
+                "checked_at": "2027-01-01T18:55:35.682018+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 41,
+                "days_until": 40,
                 "within_7_days": false
             }
         },
@@ -781,9 +781,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-24",
-                "checked_at": "2026-12-31T18:48:45.196498+00:00",
+                "checked_at": "2027-01-01T18:55:36.108798+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 55,
+                "days_until": 54,
                 "within_7_days": false
             }
         },
@@ -824,9 +824,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-17",
-                "checked_at": "2026-12-31T20:35:16.999894+00:00",
+                "checked_at": "2027-01-01T18:55:31.759553+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 48,
+                "days_until": 47,
                 "within_7_days": false
             }
         },
@@ -910,9 +910,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-02",
-                "checked_at": "2026-12-31T18:48:46.719072+00:00",
+                "checked_at": "2027-01-01T18:55:36.599326+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 61,
+                "days_until": 60,
                 "within_7_days": false
             }
         },
@@ -953,9 +953,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-03-03",
-                "checked_at": "2026-12-31T18:48:21.694724+00:00",
+                "checked_at": "2027-01-01T18:55:32.807753+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 62,
+                "days_until": 61,
                 "within_7_days": false
             }
         },
@@ -1025,7 +1025,7 @@
                 "vstop": 350.90401875699445,
                 "stop_distance_pct": 7.303122421732596,
                 "daily_ma50_distance_pct": 4.6441469955842765,
-                "daily_ma200_distance_pct": 19.901586109925407,
+                "daily_ma200_distance_pct": 19.901586196849074,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1068,7 +1068,7 @@
                 "vstop": 243.7620086669922,
                 "stop_distance_pct": 6.346238738963201,
                 "daily_ma50_distance_pct": 2.3460339380802346,
-                "daily_ma200_distance_pct": 19.832411025256214,
+                "daily_ma200_distance_pct": 19.83241081479703,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1082,9 +1082,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-31T18:48:51.110085+00:00",
+                "checked_at": "2027-01-01T18:55:37.080097+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 33,
+                "days_until": 32,
                 "within_7_days": false
             }
         },
@@ -1112,7 +1112,7 @@
                 "vstop": 69.65090515868101,
                 "stop_distance_pct": 4.12814357082921,
                 "daily_ma50_distance_pct": 3.732462317046828,
-                "daily_ma200_distance_pct": 1.755536504446531,
+                "daily_ma200_distance_pct": 1.7555363413435776,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1126,9 +1126,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-09",
-                "checked_at": "2026-12-31T18:48:52.379241+00:00",
+                "checked_at": "2027-01-01T18:55:37.506721+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 40,
+                "days_until": 39,
                 "within_7_days": false
             }
         },
@@ -1158,7 +1158,7 @@
                 "vstop": 126.59100112915038,
                 "stop_distance_pct": 5.7471495568123245,
                 "daily_ma50_distance_pct": 22.288321993184468,
-                "daily_ma200_distance_pct": 25.1388242081817,
+                "daily_ma200_distance_pct": 25.138824030273543,
                 "extended": true,
                 "extension_warning": "\u26a0\ufe0f Extended \u2014 Wait for Pullback (22.29% above 50-DMA)",
                 "vstop_multiplier": 3.0,
@@ -1172,9 +1172,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-10",
-                "checked_at": "2026-12-31T18:48:53.021894+00:00",
+                "checked_at": "2027-01-01T18:55:38.010745+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 41,
+                "days_until": 40,
                 "within_7_days": false
             }
         },
@@ -1201,7 +1201,7 @@
                 "vstop": 444.2823992649954,
                 "stop_distance_pct": 5.538151521467592,
                 "daily_ma50_distance_pct": 1.3535577687085707,
-                "daily_ma200_distance_pct": 19.63586426931194,
+                "daily_ma200_distance_pct": 19.635863851402014,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.5,
@@ -1215,9 +1215,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-31T18:48:53.632030+00:00",
+                "checked_at": "2027-01-01T18:55:38.473196+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 33,
+                "days_until": 32,
                 "within_7_days": false
             }
         },
@@ -1244,7 +1244,7 @@
                 "vstop": 73.1560197294461,
                 "stop_distance_pct": 4.5085248053617155,
                 "daily_ma50_distance_pct": 1.5524790742250156,
-                "daily_ma200_distance_pct": 10.672476307089319,
+                "daily_ma200_distance_pct": 10.672476215605297,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1258,9 +1258,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-31T18:48:24.384633+00:00",
+                "checked_at": "2027-01-01T18:55:38.935252+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -1287,7 +1287,7 @@
                 "vstop": 142.29863215624013,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -0.2776825942434299,
-                "daily_ma200_distance_pct": -5.693689418029669,
+                "daily_ma200_distance_pct": -5.693689319989803,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1325,12 +1325,12 @@
             "route": "alert",
             "context": {
                 "close": 319.8599853515625,
-                "breakout_level": 412.28412062830205,
-                "breakout_distance_pct": -22.417583082241787,
+                "breakout_level": 412.2841830905393,
+                "breakout_distance_pct": -22.41759483620065,
                 "vstop": 330.47643682079087,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -5.465327289486305,
-                "daily_ma200_distance_pct": -1.2406899959761075,
+                "daily_ma200_distance_pct": -1.2406895772222981,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1368,12 +1368,12 @@
             "route": "alert",
             "context": {
                 "close": 32.439998626708984,
-                "breakout_level": 76.33697735058026,
-                "breakout_distance_pct": -57.50421387825306,
+                "breakout_level": 76.33699280210381,
+                "breakout_distance_pct": -57.50422247991022,
                 "vstop": 34.0911977364906,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -8.978184192764974,
-                "daily_ma200_distance_pct": -18.463918723752236,
+                "daily_ma200_distance_pct": -18.463918958283188,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1416,7 +1416,7 @@
                 "vstop": 220.69133809407552,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -4.0463699897625345,
-                "daily_ma200_distance_pct": -1.2017713922619522,
+                "daily_ma200_distance_pct": -1.2017709721338643,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1454,12 +1454,12 @@
             "route": "alert",
             "context": {
                 "close": 100.79000091552734,
-                "breakout_level": 120.00744153219134,
-                "breakout_distance_pct": -16.013540803225123,
+                "breakout_level": 120.00744951395424,
+                "breakout_distance_pct": -16.01354638921172,
                 "vstop": 106.45686129463542,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -6.696560650708651,
-                "daily_ma200_distance_pct": 10.236823384168181,
+                "daily_ma200_distance_pct": 10.236823706122355,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1502,7 +1502,7 @@
                 "vstop": 97.01599985758463,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.8382095375681344,
-                "daily_ma200_distance_pct": 4.307596871368058,
+                "daily_ma200_distance_pct": 4.307596650741896,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1545,7 +1545,7 @@
                 "vstop": 63.864585292489664,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.8722944352569364,
-                "daily_ma200_distance_pct": 3.3830675244588715,
+                "daily_ma200_distance_pct": 3.3830676867924625,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1588,7 +1588,7 @@
                 "vstop": 327.1057145115828,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.6678736619328363,
-                "daily_ma200_distance_pct": 3.7364935546429168,
+                "daily_ma200_distance_pct": 3.736493658385509,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1631,7 +1631,7 @@
                 "vstop": 19.473160298867185,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -6.428357655582359,
-                "daily_ma200_distance_pct": -15.770455644406113,
+                "daily_ma200_distance_pct": -15.770455426501018,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1645,9 +1645,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-31T18:48:28.234597+00:00",
+                "checked_at": "2027-01-01T18:55:39.354760+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -1717,7 +1717,7 @@
                 "vstop": 649.4199951171875,
                 "stop_distance_pct": 2.136826550698646,
                 "daily_ma50_distance_pct": 1.4874387631509256,
-                "daily_ma200_distance_pct": 17.870490155861816,
+                "daily_ma200_distance_pct": 17.870489964182568,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -1731,9 +1731,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-31T18:48:28.873301+00:00",
+                "checked_at": "2027-01-01T18:55:33.281609+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -1755,8 +1755,8 @@
             "route": "alert",
             "context": {
                 "close": 88.8499984741211,
-                "breakout_level": 107.51269786409514,
-                "breakout_distance_pct": -17.358600203266437,
+                "breakout_level": 107.51270561739776,
+                "breakout_distance_pct": -17.358606162969316,
                 "vstop": 85.45910061782,
                 "stop_distance_pct": 3.8164298419079263,
                 "daily_ma50_distance_pct": 3.2738375845194887,
@@ -1774,9 +1774,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-03",
-                "checked_at": "2026-12-31T18:48:29.964376+00:00",
+                "checked_at": "2027-01-01T18:55:39.802357+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 34,
+                "days_until": 33,
                 "within_7_days": false
             }
         },
@@ -1818,9 +1818,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-11",
-                "checked_at": "2026-12-31T18:48:30.696523+00:00",
+                "checked_at": "2027-01-01T18:55:40.251998+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 42,
+                "days_until": 41,
                 "within_7_days": false
             }
         },
@@ -1933,7 +1933,7 @@
                 "vstop": 110.15923940009927,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -2.9183335824432026,
-                "daily_ma200_distance_pct": -3.3693609883255204,
+                "daily_ma200_distance_pct": -3.3693609210868947,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -1976,7 +1976,7 @@
                 "vstop": 95.16228567214931,
                 "stop_distance_pct": null,
                 "daily_ma50_distance_pct": -1.6867039274837408,
-                "daily_ma200_distance_pct": 9.467999875325738,
+                "daily_ma200_distance_pct": 9.467999434085916,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 2.0,
@@ -2019,7 +2019,7 @@
                 "vstop": 48.80300102233887,
                 "stop_distance_pct": 4.607112650709806,
                 "daily_ma50_distance_pct": 8.310891332799226,
-                "daily_ma200_distance_pct": 10.790030713737032,
+                "daily_ma200_distance_pct": 10.790030667975458,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2033,9 +2033,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-28",
-                "checked_at": "2026-12-31T18:48:31.686256+00:00",
+                "checked_at": "2027-01-01T18:55:40.790794+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 28,
+                "days_until": 27,
                 "within_7_days": false
             }
         },
@@ -2057,12 +2057,12 @@
             "route": "alert",
             "context": {
                 "close": 628.8699951171875,
-                "breakout_level": 679.2449037629747,
-                "breakout_distance_pct": -7.416310135963233,
+                "breakout_level": 679.2449661781178,
+                "breakout_distance_pct": -7.416318643386244,
                 "vstop": 596.5999448644156,
                 "stop_distance_pct": 5.131434239720478,
                 "daily_ma50_distance_pct": 4.15272357606285,
-                "daily_ma200_distance_pct": 13.00833130031509,
+                "daily_ma200_distance_pct": 13.00833151722438,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2076,9 +2076,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-01-26",
-                "checked_at": "2026-12-31T18:49:03.035058+00:00",
+                "checked_at": "2027-01-01T18:55:41.249230+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 26,
+                "days_until": 25,
                 "within_7_days": false
             }
         },
@@ -2205,9 +2205,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-31T18:48:46.231977+00:00",
+                "checked_at": "2027-01-01T18:55:41.732075+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -2248,9 +2248,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-25",
-                "checked_at": "2026-12-31T18:48:47.184674+00:00",
+                "checked_at": "2027-01-01T18:55:32.370033+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 56,
+                "days_until": 55,
                 "within_7_days": false
             }
         },
@@ -2321,7 +2321,7 @@
                 "vstop": 350.90401875699445,
                 "stop_distance_pct": 7.303122421732596,
                 "daily_ma50_distance_pct": 4.6441469955842765,
-                "daily_ma200_distance_pct": 19.901586109925407,
+                "daily_ma200_distance_pct": 19.901586196849074,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2364,7 +2364,7 @@
                 "vstop": 243.7620086669922,
                 "stop_distance_pct": 6.346238738963201,
                 "daily_ma50_distance_pct": 2.3460339380802346,
-                "daily_ma200_distance_pct": 19.832411025256214,
+                "daily_ma200_distance_pct": 19.83241081479703,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2378,9 +2378,9 @@
             "earnings": {
                 "status": "provider_reported",
                 "date": "2027-02-02",
-                "checked_at": "2026-12-31T18:48:51.110085+00:00",
+                "checked_at": "2027-01-01T18:55:37.080097+00:00",
                 "source": "Yahoo Finance",
-                "days_until": 33,
+                "days_until": 32,
                 "within_7_days": false
             }
         },
@@ -2407,7 +2407,7 @@
                 "vstop": 131.3331059910047,
                 "stop_distance_pct": 5.800381784642655,
                 "daily_ma50_distance_pct": 1.3022783981997585,
-                "daily_ma200_distance_pct": 10.967877375672108,
+                "daily_ma200_distance_pct": 10.967877173518815,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -2451,7 +2451,7 @@
                 "vstop": 205.02488179092788,
                 "stop_distance_pct": 5.023909562036274,
                 "daily_ma50_distance_pct": 1.4070711592203105,
-                "daily_ma200_distance_pct": 9.688122505126406,
+                "daily_ma200_distance_pct": 9.688122335037107,
                 "extended": false,
                 "extension_warning": "",
                 "vstop_multiplier": 3.0,
@@ -3364,888 +3364,7 @@
             "Monthly": "bearish"
         }
     },
-    "changes": [
-        {
-            "type": "trend_changed",
-            "ticker": "AMD",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "APO",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "AVGO",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "IOT",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "LLY",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "META",
-            "timeframe": "Monthly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MSFT",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PLTR",
-            "timeframe": "Monthly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "T",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SPY",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SPY",
-            "timeframe": "Monthly",
-            "from": "mixed",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ENR",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ENR",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "FTGFF",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "FTGFF",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "IRM",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "AAPL",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "AAPL",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "U",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SHOP",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "NCLH",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SNOW",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CCL",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CCL",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CRWD",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ZS",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "AFRM",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CELH",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CELH",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MPC",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "VLO",
-            "timeframe": "Weekly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "VLO",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PSX",
-            "timeframe": "Weekly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PSX",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "XOM",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "WMB",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CSCO",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ISRG",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ISRG",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "AMGN",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PM",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PM",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MO",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "WMT",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "WMT",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "HD",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "EOG",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "LOW",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "COP",
-            "timeframe": "Weekly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "EL",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "LIN",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ECL",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "ECL",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "APD",
-            "timeframe": "Weekly",
-            "from": "mixed",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "APD",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SO",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SO",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CEG",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "DUK",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "DUK",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CVX",
-            "timeframe": "Weekly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CVX",
-            "timeframe": "Monthly",
-            "from": "mixed",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CL",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "EXC",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SBUX",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "SBUX",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MDLZ",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PEP",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PSA",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "O",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CMG",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MA",
-            "timeframe": "Weekly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "MA",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "BLK",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CCI",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "VMRK",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "JNJ",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "D",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "D",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "FE",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "EQIX",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "CHTR",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "KO",
-            "timeframe": "Monthly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "PINS",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "QCOM",
-            "timeframe": "Monthly",
-            "from": "mixed",
-            "to": "bearish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "LMT",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "bullish",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "URI",
-            "timeframe": "Weekly",
-            "from": "bullish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        },
-        {
-            "type": "trend_changed",
-            "ticker": "URI",
-            "timeframe": "Monthly",
-            "from": "bearish",
-            "to": "mixed",
-            "asof": "2026-12-31",
-            "observed_at": "2027-01-01T13:03:21.164352+00:00",
-            "policy": "daily-risk-v2"
-        }
-    ],
+    "changes": [],
     "asset_profiles": {
         "available": 176,
         "mega_caps": 46,
